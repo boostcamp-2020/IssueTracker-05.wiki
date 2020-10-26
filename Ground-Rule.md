@@ -1,4 +1,4 @@
-# 5팀 - Ground Rule
+# 🔥 5팀 - Ground Rule 🔥 
 
 ## 7계명
 
