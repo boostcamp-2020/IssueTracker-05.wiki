@@ -1,1 +1,1 @@
-Welcome to the IssueTracker-05 wiki!
+[Day1 회고](https://github.com/boostcamp-2020/IssueTracker-05/wiki/Day1-%ED%9A%8C%EA%B3%A0)
