@@ -11,3 +11,8 @@
 
 ### 위클리 회고 📚 
 
+<br>
+
+### 주간 개발 진행 과정
+
+- [Week1](https://github.com/boostcamp-2020/IssueTracker-05/wiki/Week01-%EA%B0%9C%EB%B0%9C-%EC%A7%84%ED%96%89-%EA%B3%BC%EC%A0%95)
