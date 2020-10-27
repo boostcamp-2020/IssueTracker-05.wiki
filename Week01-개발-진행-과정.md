@@ -23,7 +23,29 @@
     - 유튜브 [[링크]](https://www.youtube.com/watch?v=1fPkMipHqFE&t=156s&ab_channel=iOSDeveloperfromUkraine)
     
     ![Oct-27-2020 22-05-50](https://user-images.githubusercontent.com/23518265/97305610-aced5100-18a0-11eb-8d52-c02cecb8f51c.gif)
+- Preview 를 사용하기 위해서는 UIViewRepresentable 을 상속받는 구조체가 필요
+~~~swift
+extension UIView {
 
+    var liveView: some View {
+        LiveView(view: self)
+    }
+    
+    struct LiveView<V: UIView>: UIViewRepresentable {
+        
+        let view: V
+        
+        func makeUIView(context: UIViewRepresentableContext<LiveView<V>>) -> V {
+            return view
+        }
+        
+        func updateUIView(_ uiView: V, context: UIViewRepresentableContext<LiveView<V>>) {
+            
+        }
+        
+    }
+}
+~~~
 
 ### Day3
 
