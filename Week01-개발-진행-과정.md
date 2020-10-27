@@ -9,15 +9,15 @@
 
 ### Day2
 
-![](https://i.imgur.com/ReELC4r.png)
-
 - 깃헙 이슈와 마일스톤, 프로젝트 정리
 
-![](https://i.imgur.com/Dg0y0h3.png)
+    ![](https://i.imgur.com/ReELC4r.png)
 
 - 웹 개발환경 세팅
     - 프론트 : React App 설치
     - 백 : babel, eslint, prettier, webpack, 아키텍쳐 설계
+    
+    ![](https://i.imgur.com/Dg0y0h3.png)
 
 ### Day3
 
