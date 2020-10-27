@@ -20,7 +20,7 @@
     ![](https://i.imgur.com/Dg0y0h3.png)
 
 - Preview 적용
-    - https://www.youtube.com/watch?v=1fPkMipHqFE&t=156s&ab_channel=iOSDeveloperfromUkraine
+    - 유튜브 [[링크]](https://www.youtube.com/watch?v=1fPkMipHqFE&t=156s&ab_channel=iOSDeveloperfromUkraine)
 [Imgur](https://i.imgur.com/Q3ChFzK.gifv)
 
 ### Day3
