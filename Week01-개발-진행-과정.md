@@ -5,7 +5,7 @@
 - erd 설계
   - OAuth 여부에 따라 Boolean값과 uid가 변경된다.
 
-    ![](https://i.imgur.com/NDXh26j.png)
+    ![](https://i.imgur.com/nhTtYOd.png)
 
 ### Day2
 
