@@ -19,6 +19,9 @@
     
     ![](https://i.imgur.com/Dg0y0h3.png)
 
+- Preview 적용
+
+
 ### Day3
 
 ### Day4
