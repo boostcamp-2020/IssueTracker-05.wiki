@@ -21,6 +21,7 @@
 
 - Preview 적용
 
+![](https://imgur.com/Q3ChFzK)
 
 ### Day3
 
