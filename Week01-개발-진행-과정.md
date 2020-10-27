@@ -20,7 +20,7 @@
     ![](https://i.imgur.com/Dg0y0h3.png)
 
 - Preview 적용
-    - 유튜브 [[링크]](https://www.youtube.com/watch?v=1fPkMipHqFE&t=156s&ab_channel=iOSDeveloperfromUkraine)
+    - Instant Run 이나 Hot Reload를 SwiftUI를 사용하지 않고, UIKit 에서 사용하고 싶어서 찾아봤다.[[참고 영상]](https://www.youtube.com/watch?v=1fPkMipHqFE&t=156s&ab_channel=iOSDeveloperfromUkraine)
     
     ![Oct-27-2020 22-05-50](https://user-images.githubusercontent.com/23518265/97305610-aced5100-18a0-11eb-8d52-c02cecb8f51c.gif)
 - Preview 를 사용하기 위해서는 UIViewRepresentable 을 상속받는 구조체가 필요
