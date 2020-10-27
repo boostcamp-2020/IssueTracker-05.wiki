@@ -21,7 +21,8 @@
 
 - Preview 적용
     - 유튜브 [[링크]](https://www.youtube.com/watch?v=1fPkMipHqFE&t=156s&ab_channel=iOSDeveloperfromUkraine)
-[Imgur](https://i.imgur.com/Q3ChFzK.gifv)
+    - ![Oct-27-2020 22-05-50](https://user-images.githubusercontent.com/23518265/97305610-aced5100-18a0-11eb-8d52-c02cecb8f51c.gif)
+
 
 ### Day3
 
