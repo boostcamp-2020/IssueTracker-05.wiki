@@ -8,6 +8,8 @@
 
 ### 데일리 스크럼 👨🏻‍🏫 
 - [Day02 스크럼](https://github.com/boostcamp-2020/IssueTracker-05/wiki/Day02-%EC%8A%A4%ED%81%AC%EB%9F%BC)
+- [Day03 스크럼](https://github.com/boostcamp-2020/IssueTracker-05/wiki/Day03-%EC%8A%A4%ED%81%AC%EB%9F%BC)
+
 <br>
 
 ### 위클리 회고 📚 
