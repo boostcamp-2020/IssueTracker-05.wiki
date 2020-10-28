@@ -35,5 +35,8 @@
 <details><summary> 학습하며 문서 정리 ✏️</summary>
 <p>
 
+- [참고문서](https://github.com/boostcamp-2020/IssueTracker-05/wiki/%EC%B0%B8%EA%B3%A0%EB%AC%B8%EC%84%9C)
+- [직접 작성한 문서]()
+
 </p>
 </details>
