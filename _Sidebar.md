@@ -32,7 +32,7 @@
 </p>
 </details>
 
-<details><summary>참고 문서</summary>
+<details><summary> 학습하며 문서 정리 ✏️</summary>
 <p>
 
 </p>
