@@ -83,7 +83,7 @@ extension UIView {
 
 ### iOS
 
-- TBA
+- ValidationChecker 구현
 
 </p>
 </details>
