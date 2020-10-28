@@ -83,7 +83,11 @@ extension UIView {
 
 ### iOS
 
+- RxSwift(Observable, Subscribe, RxCocoa)학습
+- 깃허브 이번 주 할 일 마일스톤 할당
 - ValidationChecker 구현
+- IssueListModel 구현, 더미 데이터 생성
+- IssueListMainViewController 구현
 
 </p>
 </details>
