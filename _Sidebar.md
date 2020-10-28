@@ -5,8 +5,7 @@
 <details><summary>데일리 회고 📖</summary>
 <p>
 
-- [Day1 회고](https://github.com/boostcamp-2020/IssueTracker-05/wiki/Day01-%ED%9A%8C%EA%B3%A0)
-- [Day2 회고](https://github.com/boostcamp-2020/IssueTracker-05/wiki/Day02-%ED%9A%8C%EA%B3%A0)
+- [Week1 데일리 회고](https://github.com/boostcamp-2020/IssueTracker-05/wiki/Week01-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%ED%9A%8C%EA%B3%A0)
 
 </p>
 </details>
