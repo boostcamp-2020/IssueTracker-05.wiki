@@ -11,7 +11,7 @@
 </p>
 </details>
 
-<details><summary>데일리 스크럼</summary>
+<details><summary>데일리 스크럼 👨🏻‍🏫</summary>
 <p>
 
 - [Day2 스크럼](https://github.com/boostcamp-2020/IssueTracker-05/wiki/Day02-%EC%8A%A4%ED%81%AC%EB%9F%BC)
@@ -20,7 +20,7 @@
 </p>
 </details>
 
-<details><summary>위클리 팀 회고</summary>
+<details><summary>위클리 팀 회고 📚</summary>
 <p>
 
 </p>
