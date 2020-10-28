@@ -36,7 +36,7 @@
 <p>
 
 - [참고문서](https://github.com/boostcamp-2020/IssueTracker-05/wiki/%EC%B0%B8%EA%B3%A0%EB%AC%B8%EC%84%9C)
-- [직접 작성한 문서]()
+- [직접 작성한 문서](https://github.com/boostcamp-2020/IssueTracker-05/wiki/%EC%A7%81%EC%A0%91-%EC%9E%91%EC%84%B1%ED%95%9C-%EB%AC%B8%EC%84%9C)
 
 </p>
 </details>
