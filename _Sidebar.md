@@ -1,6 +1,6 @@
-[그라운드 룰](https://github.com/boostcamp-2020/IssueTracker-05/wiki/Ground-Rule)
+[⚠️ 그라운드 룰 ⚠️](https://github.com/boostcamp-2020/IssueTracker-05/wiki/Ground-Rule)
 
-[요구사항 명세서](https://docs.google.com/spreadsheets/d/1b-VofzGHSOVnBWABg0ouAjqW2dhDYXcouFnjbKV5CNI/edit#gid=0)
+[요구사항 명세서 📝](https://docs.google.com/spreadsheets/d/1b-VofzGHSOVnBWABg0ouAjqW2dhDYXcouFnjbKV5CNI/edit#gid=0)
 
 <details><summary>데일리 회고 📖</summary>
 <p>
@@ -26,7 +26,7 @@
 </p>
 </details>
 
-<details><summary>주간 개발 진행 과정</summary>
+<details><summary>주간 개발 진행 과정 💻</summary>
 <p>
 
 - [Week1 개발 진행 과정](https://github.com/boostcamp-2020/IssueTracker-05/wiki/Week01-%EA%B0%9C%EB%B0%9C-%EC%A7%84%ED%96%89-%EA%B3%BC%EC%A0%95)
