@@ -13,8 +13,7 @@
 <details><summary>데일리 스크럼 👨🏻‍🏫</summary>
 <p>
 
-- [Day2 스크럼](https://github.com/boostcamp-2020/IssueTracker-05/wiki/Day02-%EC%8A%A4%ED%81%AC%EB%9F%BC)
-- [Day3 스크럼](https://github.com/boostcamp-2020/IssueTracker-05/wiki/Day03-%EC%8A%A4%ED%81%AC%EB%9F%BC)
+- [Week1 스크럼 회고](https://github.com/boostcamp-2020/IssueTracker-05/wiki/Week01-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%ED%9A%8C%EA%B3%A0)
 
 </p>
 </details>
