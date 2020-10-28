@@ -7,6 +7,8 @@
 #### 서버 폴더 구조
 
 ```text
+build
+ |_ app.js
 src
  |_ api
      |_ controllers
@@ -24,6 +26,9 @@ src
 
 
 #### 각 폴더의 역할
+- build
+  - webpack을 통해 나온 결과물
+  - 해당 app.js를 통해 서버를 실행한다.
 
 - src
   - server를 실질적으로 동작시키는 코드를 담고 있는 부분
