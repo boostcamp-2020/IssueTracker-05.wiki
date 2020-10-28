@@ -1,4 +1,7 @@
-### Day1
+<details><summary> Day1 </summary>
+<p>
+
+### Common
 
 - Ground Rule 작성
 - 요구사항 명세서 작성 [[링크]](https://docs.google.com/spreadsheets/d/1b-VofzGHSOVnBWABg0ouAjqW2dhDYXcouFnjbKV5CNI/edit#gid=0)
@@ -7,15 +10,21 @@
 
     ![](https://i.imgur.com/nhTtYOd.png)
 
-<hr>
+</p>
+</details>
 
-### Day2
+<details><summary> Day2 </summary>
+<p>
 
-#### Web
+### Common
 
 - 깃헙 이슈와 마일스톤, 프로젝트 정리
 
     ![](https://i.imgur.com/ReELC4r.png)
+
+- 가상서버 구축 및 sql 환경 설정
+
+### Web
 
 - 웹 개발환경 세팅
     - 프론트 : React App 설치
@@ -23,9 +32,7 @@
     
     ![](https://i.imgur.com/Dg0y0h3.png)
 
-- 가상서버 구축 및 sql 환경 설정
-
-#### iOS
+### iOS
 
 - Preview 적용
     - Instant Run 이나 Hot Reload를 SwiftUI를 사용하지 않고, UIKit 에서 사용하고 싶어서 찾아봤다.[[참고 영상]](https://www.youtube.com/watch?v=1fPkMipHqFE&t=156s&ab_channel=iOSDeveloperfromUkraine)
@@ -57,10 +64,5 @@ extension UIView {
 }
 ~~~
 
-<hr>
-
-### Day3
-
-### Day4
-
-### Day5
+</p>
+</details>
