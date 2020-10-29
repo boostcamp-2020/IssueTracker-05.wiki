@@ -1,27 +1,110 @@
-# [Ground Rule](https://github.com/boostcamp-2020/IssueTracker-05/wiki/Ground-Rule)
-<!--
-### 데일리 회고 📖 
-- [Day01 회고](https://github.com/boostcamp-2020/IssueTracker-05/wiki/Day01-%ED%9A%8C%EA%B3%A0)
-- [Day02 회고](https://github.com/boostcamp-2020/IssueTracker-05/wiki/Day02-%ED%9A%8C%EA%B3%A0)
+# 이슈 트래커 5팀 홈페이지
+
+안녕하세요👨‍👨‍👦 저희는 개발에 **美**친 남자들이 모인 이슈트래커 5팀입니다. <br> 바로 저희 팀에 대해 구구절절 소개해드리겠습니다. 
+
+음악 들으면서 보세요
+[![음악](https://img.youtube.com/vi/Bcuv97cpeEc/0.jpg)](https://www.youtube.com/watch?v=Bcuv97cpeEc)
+
+## 5팀 소개 TMI
+
+- 모두 '남자'입니다.
+- 전부 군필자 입니다. 가짜 개발자 향기가 솔솔
+- 아직 20대 팔팔한 청춘들입니다.
+- 저희의 나이는 등차 수열을 이루고 있습니다.
+- 모두 경기도에 거주하지만 결코 가깝지는 않습니다. 동서남북 다 찢어져있어요 무슨 일..? 저희 다섯 명에서 서울을 포위할 수 있습니다. 
+- 전공자 3명, 비전공자 2명이 함께 하고 있습니다.
+- 맥 2, 리눅스 1, 윈도우 2 이렇게 사용하고 있습니다.
+- 저희 작업복은 검정색 후드티셔츠입니다.
+- 비흡연자가 네 명 있습니다.
+
+
+## 개발에 美친 사람들 소개
+
+**[J005 강석민](https://github.com/Kangsukmin)**
+
+- 꿈: CEO
+- 좌우명: 타이탄이 되자
 
 <br>
 
-### 데일리 스크럼 👨🏻‍🏫 
-- [Day02 스크럼](https://github.com/boostcamp-2020/IssueTracker-05/wiki/Day02-%EC%8A%A4%ED%81%AC%EB%9F%BC)
-- [Day03 스크럼](https://github.com/boostcamp-2020/IssueTracker-05/wiki/Day03-%EC%8A%A4%ED%81%AC%EB%9F%BC)
+**[J131 윤현우](https://github.com/Mong-Gu)**
+
+- 꿈: 행복한 가정 속에서 오손도손 살아가는 사람 :family: 
+- 좌우명: 오늘에 감사하자 :pray: 
 
 <br>
 
-### 위클리 회고 📚 
+**[J214 한상욱](https://github.com/hansanguk0222)**
+
+- 꿈: 대통령 :japanese_castle:
+- 좌우명: 정직하게 살자
 
 <br>
 
-### 주간 개발 진행 과정
+**[S050 정재명](https://github.com/jjm159)**
 
-- [Week1](https://github.com/boostcamp-2020/IssueTracker-05/wiki/Week01-%EA%B0%9C%EB%B0%9C-%EC%A7%84%ED%96%89-%EA%B3%BC%EC%A0%95)
--->
+- 꿈: 멋진 아빠👨‍👩‍👦
+- 좌우명: 즐겁게 살기
 
-## 회의 템플릿
-- [데일리 회고](https://github.com/boostcamp-2020/IssueTracker-05/wiki/%EB%8D%B0%EC%9D%BC%EB%A6%AC-%ED%9A%8C%EA%B3%A0-%ED%85%9C%ED%94%8C%EB%A6%BF) 
+<br>
+
+**[S057 조정래](https://github.com/chojl1125)**
+
+- 꿈: 건물주 🕍🏢🏠
+- 좌우명: 자라고 잘하자 
+
+<br>
+
+## Ground Rule 
+
+저희의 룰을 소개합니다.
+
+- [그라운드 룰](https://github.com/boostcamp-2020/IssueTracker-05/wiki/Ground-Rule)
+
+<br>
+
+## 우리의 프로젝트 ❤️
+
+- 프로젝트 분석
+    - [Backlog](https://docs.google.com/spreadsheets/d/1b-VofzGHSOVnBWABg0ouAjqW2dhDYXcouFnjbKV5CNI/edit#gid=0)
+
+<br>
+
+## 매일 기록하기📝
+
+멋진 사나이들과 함께하는 소중한 하루 하루를 기록합니다.
+
+- 데일리 스크럼
+    - [1주차 데일리 스크럼](https://github.com/boostcamp-2020/IssueTracker-05/wiki/Week01-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
+    - [2주차 데일리 스크럼]()
+    - [3주차 데일리 스크럼]()
+
+- 데일리 회고
+    - [1주차 데일리 회고](https://github.com/boostcamp-2020/IssueTracker-05/wiki/Week01-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%ED%9A%8C%EA%B3%A0)
+    - [2주차 데일리 회고]()
+    - [3주차 데일리 회고]()
+
+- 개발 진행 과정
+    - [1주차](https://github.com/boostcamp-2020/IssueTracker-05/wiki/Week01-%EA%B0%9C%EB%B0%9C-%EC%A7%84%ED%96%89-%EA%B3%BC%EC%A0%95)
+    - [2주차]()
+    - [3주차]()
+
+- 위클리 팀 회고 
+
+<br>
+
+## 학습 정리 📕
+
+죽어라 구현만 하지 않습니다. 먼저 자신의 부족함을 인정하고 뭐든 이해하고 적용해보려고 노력합니다. 시간 날 때 마다 미흡한 부분을 학습하고 정리 후 서로에게 공유합니다. 
+
+- [참고 문서](https://github.com/boostcamp-2020/IssueTracker-05/wiki/%EC%B0%B8%EA%B3%A0%EB%AC%B8%EC%84%9C)
+- [학습 정리](https://github.com/boostcamp-2020/IssueTracker-05/wiki/%EC%A7%81%EC%A0%91-%EC%9E%91%EC%84%B1%ED%95%9C-%EB%AC%B8%EC%84%9C)
+
+<br>
+
+## 회의 템플릿 🖼
+
+- [데일리 회고](https://github.com/boostcamp-2020/IssueTracker-05/wiki/%EB%8D%B0%EC%9D%BC%EB%A6%AC-%ED%9A%8C%EA%B3%A0-%ED%85%9C%ED%94%8C%EB%A6%BF)
 - [데일리 스크럼](https://github.com/boostcamp-2020/IssueTracker-05/wiki/%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC-%ED%85%9C%ED%94%8C%EB%A6%BF)
-- 위클리 회고
+- [위클리 회고]()
+
