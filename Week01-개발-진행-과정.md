@@ -136,8 +136,13 @@ extension UIView {
         - 이후 추가적인 인증없이 keyChain 에 저장된 정보를 통해 로그인 가능
 
 - IssueList 화면 구성
+     - RxSwift를 활용하여 ViewModel 구현 후 SearchList 뷰 컨트롤러에서 바인딩
      - Search bar 에서 검색 중일때는 Cell Title의 String Matching 을 통해 검색 결과 노출
-     - 검색 완료 시 Result Collection View 를 보여 줌
+     - 검색 완료 시 다시 Result Collection View 표시
+
+- TabBarController 화면 구성
+     - Dummy Token이 존재하면 TabBarController가 첫번 째 화면이 되고 그렇지 않으면 로그인 화면이 첫번 째 화면이 되도록 구성
+     - LabelList, MilestoneList 씬도 TabBarController에 추가
 <hr>
 
 </p>
