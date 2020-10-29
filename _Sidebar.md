@@ -1,3 +1,5 @@
+<br>
+
 #### [⚠️ 그라운드 룰 ⚠️](https://github.com/boostcamp-2020/IssueTracker-05/wiki/Ground-Rule)
 
 #### [📝 요구사항 명세서 📝](https://docs.google.com/spreadsheets/d/1b-VofzGHSOVnBWABg0ouAjqW2dhDYXcouFnjbKV5CNI/edit#gid=0)
@@ -51,3 +53,5 @@ ___
 #### [✏️ 참고 문서 ✏️](https://github.com/boostcamp-2020/IssueTracker-05/wiki/%EC%B0%B8%EA%B3%A0%EB%AC%B8%EC%84%9C)
 
 #### [🧧 학습 정리 🧧](https://github.com/boostcamp-2020/IssueTracker-05/wiki/%EC%A7%81%EC%A0%91-%EC%9E%91%EC%84%B1%ED%95%9C-%EB%AC%B8%EC%84%9C)
+
+<br>
