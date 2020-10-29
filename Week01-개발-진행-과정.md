@@ -91,3 +91,26 @@ extension UIView {
 
 </p>
 </details>
+
+<details><summary> Day4 </summary>
+<p>
+
+### Web
+
+- 모듈을 import할 때 `'../../controllers/~'`와 같이 경로의 depth가 깊어질 때 소스코드가 지저분해지는 것을 방지하기 위해 babel 환경설정
+    - 기존에는 `module_alias` 모듈을 설치하여 이용하고 있었으나 VS Code 상에서 빨간 밑줄이 자꾸만 그어지는 문제가 발생하여 babel의 기능을 활용하고자 결정
+    - 그 결과, `'@controllers/~'`와 같은 형태로 변경
+
+- 회원가입 기능 구현
+    - Seqeulize DB를 활용하여 id 중복검사 함수 구현
+    - Seqeulize DB를 활용하여 새로운 유저 생성 함수 구현
+    - bcrypt를 활용하여 새로운 유저 생성 시 패스워드 해쉬화 함수 구현
+    - 정규표현식을 활용하여 기획서에서 요구하는 id와 패스워드 조건 검증하는 함수 구현
+
+- 로그인 기능 일부 구현
+    - bcrypt를 활용하여 유저가 입력한 패스워드가 일치하는지 검증하는 함수 구현
+
+### iOS
+
+</p>
+</details>
