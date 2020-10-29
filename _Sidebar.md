@@ -36,7 +36,7 @@ ___
 - [Week 1]()
 
 
-### 💻 주간 개발 진행 과정 💻
+### 💻 주간 개발 진행 💻
 
 - [Week1 개발 진행 과정](https://github.com/boostcamp-2020/IssueTracker-05/wiki/Week01-%EA%B0%9C%EB%B0%9C-%EC%A7%84%ED%96%89-%EA%B3%BC%EC%A0%95)
 
