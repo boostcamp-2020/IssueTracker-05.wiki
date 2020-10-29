@@ -2,7 +2,7 @@
 
 [요구사항 명세서 📝](https://docs.google.com/spreadsheets/d/1b-VofzGHSOVnBWABg0ouAjqW2dhDYXcouFnjbKV5CNI/edit#gid=0)
 
-<details><summary>데일리 회고 📖</summary>
+<details><summary><h2>데일리 회고 📖</h2></summary>
 <p>
 
 - [Week1 데일리 회고](https://github.com/boostcamp-2020/IssueTracker-05/wiki/Week01-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%ED%9A%8C%EA%B3%A0)
