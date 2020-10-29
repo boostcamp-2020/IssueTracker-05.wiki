@@ -122,6 +122,11 @@ extension UIView {
 - VS Code의 REST Client Extension을 활용하여 API 테스트 코드 구현
     - 회원가입을 시도한 id가 DB 내에 저장되어있는지 중복 여부 검사
     - 중복 여부를 마친 id가 DB 내에 저장되는지 검사
+    
+- OAuth
+    - Github와 Apple를 passport로 설치
+    - Github 로그인 구현
+    - Apple 로그인의 경우 개발자 계정이 필요하므로 잠시 보류
 
 ### iOS
 - github, Apple OAuth 2.0 로그인 구현
