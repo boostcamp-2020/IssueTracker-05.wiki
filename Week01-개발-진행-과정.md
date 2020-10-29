@@ -1,3 +1,7 @@
+### Week01 (2020.10.26 ~ 2020.10.30) 개발 진행 과정
+
+<hr>
+
 <details><summary> Day1 - 2020.10.26(월) </summary>
 <p>
 
@@ -9,6 +13,7 @@
   - OAuth 여부에 따라 Boolean값과 uid가 변경된다.
 
     ![](https://i.imgur.com/nhTtYOd.png)
+<hr>
 
 </p>
 </details>
@@ -64,6 +69,8 @@ extension UIView {
 }
 ~~~
 
+<hr>
+
 </p>
 </details>
 
@@ -89,6 +96,8 @@ extension UIView {
 - IssueListModel 구현, 더미 데이터 생성
 - IssueListMainViewController 구현
 
+<hr>
+
 </p>
 </details>
 
@@ -111,6 +120,8 @@ extension UIView {
     - bcrypt를 활용하여 유저가 입력한 패스워드가 일치하는지 검증하는 함수 구현
 
 ### iOS
+
+<hr>
 
 </p>
 </details>
