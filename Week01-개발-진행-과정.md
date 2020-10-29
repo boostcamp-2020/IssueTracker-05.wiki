@@ -1,4 +1,4 @@
-<details><summary> Day1 </summary>
+<details><summary> Day1 - 2020.10.26(월) </summary>
 <p>
 
 ### Common
@@ -13,7 +13,7 @@
 </p>
 </details>
 
-<details><summary> Day2 </summary>
+<details><summary> Day2 - 2020.10.27(화) </summary>
 <p>
 
 ### Common
@@ -67,7 +67,7 @@ extension UIView {
 </p>
 </details>
 
-<details><summary> Day3 </summary>
+<details><summary> Day3 - 2020.10.28(수) </summary>
 <p>
 
 ### Common
@@ -92,7 +92,7 @@ extension UIView {
 </p>
 </details>
 
-<details><summary> Day4 </summary>
+<details><summary> Day4 - 2020.10.29(목) </summary>
 <p>
 
 ### Web
