@@ -1,7 +1,5 @@
 ## [⚠️ 그라운드 룰 ⚠️](https://github.com/boostcamp-2020/IssueTracker-05/wiki/Ground-Rule)
 
----
-
 ### [📝 요구사항 명세서 📝](https://docs.google.com/spreadsheets/d/1b-VofzGHSOVnBWABg0ouAjqW2dhDYXcouFnjbKV5CNI/edit#gid=0)
 
 ___
@@ -31,7 +29,7 @@ ___
 </p>
 </details>
 
-### 💻 주간 개발 진행 과정 💻
+### 💻 주간 개발 진행 💻
 
 <details><summary> Week 1 </summary>
 <p>
