@@ -1,8 +1,10 @@
 ## [⚠️ 그라운드 룰 ⚠️](https://github.com/boostcamp-2020/IssueTracker-05/wiki/Ground-Rule)
 
+---
+
 ### [📝 요구사항 명세서 📝](https://docs.google.com/spreadsheets/d/1b-VofzGHSOVnBWABg0ouAjqW2dhDYXcouFnjbKV5CNI/edit#gid=0)
 
----
+___
 
 ### 🎈 데일리 회고 🎈
 
@@ -29,14 +31,23 @@
 </p>
 </details>
 
+### 💻 주간 개발 진행 과정 💻
+
+<details><summary> Week 1 </summary>
+<p>
+
+- [Day 01](https://github.com/boostcamp-2020/IssueTracker-05/wiki/Day01-%EA%B0%9C%EB%B0%9C)
+- [Day 02](https://github.com/boostcamp-2020/IssueTracker-05/wiki/Day02-%EA%B0%9C%EB%B0%9C)
+- [Day 03](https://github.com/boostcamp-2020/IssueTracker-05/wiki/Day03-%EA%B0%9C%EB%B0%9C)
+- [Day 04](https://github.com/boostcamp-2020/IssueTracker-05/wiki/Day04-%EA%B0%9C%EB%B0%9C)
+
+</p>
+</details>
+
 ### 📚 위클리 팀 회고 📚
 
 - [Week 1]()
 
-
-### 💻 주간 개발 진행 💻
-
-- [Week1 개발 진행 과정](https://github.com/boostcamp-2020/IssueTracker-05/wiki/Week01-%EA%B0%9C%EB%B0%9C-%EC%A7%84%ED%96%89-%EA%B3%BC%EC%A0%95)
 
 ### ✏️ 학습하며 문서 정리 ✏️
 <p>
