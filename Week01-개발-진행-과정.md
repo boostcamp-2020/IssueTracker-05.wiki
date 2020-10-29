@@ -110,7 +110,7 @@ extension UIView {
     - 기존에는 `module_alias` 모듈을 설치하여 이용하고 있었으나 VS Code 상에서 빨간 밑줄이 자꾸만 그어지는 문제가 발생하여 babel의 기능을 활용하고자 결정
     - 그 결과, `'@controllers/~'`와 같은 형태로 변경
 
-- 회원가입 기능 구현
+- 로컬 회원가입 기능 구현
     - Seqeulize DB를 활용하여 id 중복검사 함수 구현
     - Seqeulize DB를 활용하여 새로운 유저 생성 함수 구현
     - bcrypt를 활용하여 새로운 유저 생성 시 패스워드 해쉬화 함수 구현
