@@ -124,7 +124,20 @@ extension UIView {
     - 중복 여부를 마친 id가 DB 내에 저장되는지 검사
 
 ### iOS
+- github, Apple OAuth 2.0 로그인 구현
+    - github OAuth
+        - OAuth Application 등록 후 Credential ID, Secret 값 획득
+        - redirection_url 으로 Code 획득
+        - Code 를 통해 Access_token 획득
+        - github API 를 통해 User Info 요청
+    - Apple OAuth
+        - 최초 1회에 한해서 Apple Email 및 Password 요청
+        - ASAuthorizationAppleIDCredential 에서 User 정보 추출 
+        - 이후 추가적인 인증없이 keyChain 에 저장된 정보를 통해 로그인 가능
 
+- IssueList 화면 구성
+     - Search bar 에서 검색 중일때는 Cell Title의 String Matching 을 통해 검색 결과 노출
+     - 검색 완료 시 Result Collection View 를 보여 줌
 <hr>
 
 </p>
