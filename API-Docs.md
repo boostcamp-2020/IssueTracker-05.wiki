@@ -3,7 +3,7 @@
 
 ###  Summary
 
-#### [User]()
+#### [User](https://github.com/boostcamp-2020/IssueTracker-05/wiki/API-Docs#1-user)
 
 | Method   | URI      | Description |
 | -------- | -------- | ----------- |
@@ -13,7 +13,7 @@
 | POST | api/signup | 새로운 로컬 회원의 정보를 생성 |
 | POST | api/signup/check-id | 새로운 로컬 회원이 회원가입할 때 중복된 아이디가 존재하는지 여부 검사 |
 
-#### [Issue]()
+#### [Issue](https://github.com/boostcamp-2020/IssueTracker-05/wiki/API-Docs#2issue)
 
 | Method   | URI      | Description |
 | -------- | -------- | ----------- |
@@ -23,7 +23,7 @@
 | PATCH    | api/issue/:id | 특정 이슈를 수정한다. |
 | DELETE   | api/issue/:id | 특정 이슈를 삭제한다. |
 
-#### [Label]()
+#### [Label](https://github.com/boostcamp-2020/IssueTracker-05/wiki/API-Docs#3-label)
 
 | Method   | URI      | Description |
 | -------- | -------- | ----------- |
@@ -645,7 +645,7 @@
 
 <br>
 
-### 4. 마일스톤
+### 4. Milestone
 
 #### 4-1. 등록된 마일스톤 불러오기
 | Method   | URI      | Description |
@@ -837,7 +837,7 @@
 
 <br>
 
-### 5. 댓글
+### 5. Comment
 
 #### 5-1. 댓글 생성
 | Method   | URI      | Description |
