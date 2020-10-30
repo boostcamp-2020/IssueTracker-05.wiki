@@ -33,7 +33,7 @@
 | PATCH    | api/label/:id | 특정 레이블을 수정한다. |
 | DELETE   | api/label/:id | 특정 레이블을 삭제한다. |
 
-#### [Milestone]()
+#### [Milestone](https://github.com/boostcamp-2020/IssueTracker-05/wiki/API-Docs#4-milestone)
 
 | Method   | URI      | Description |
 | -------- | --------     | ----------- |
@@ -43,7 +43,7 @@
 | PATCH    | api/milestone/:id | 특정 마일스톤을 수정한다. |
 | DELETE   | api/milestone/:id | 특정 마일스톤을 삭제한다. |
 
-#### [Comment]()
+#### [Comment](https://github.com/boostcamp-2020/IssueTracker-05/wiki/API-Docs#5-comment)
 
 | Method   | URI      | Description |
 | -------- | -------- | ----------- |
