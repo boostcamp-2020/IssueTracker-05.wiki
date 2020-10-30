@@ -46,9 +46,9 @@ ___
 </p>
 </details>
 
-#### 위클리 피어세션 
+#### 🧑🏻‍🤝‍🧑🏻 피어세션 🧑🏻‍🤝‍🧑🏻 
 
-- [Week1]()
+- [Week1](https://github.com/boostcamp-2020/IssueTracker-05/wiki/Week01-%ED%94%BC%EC%96%B4%EC%84%B8%EC%85%98)
 
 #### 📚 위클리 팀 회고 📚
 
