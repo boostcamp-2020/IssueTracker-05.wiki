@@ -3,6 +3,7 @@
 안녕하세요👨‍👨‍👦 저희는 개발에 **美**친 남자들이 모인 이슈트래커 5팀입니다. <br> 바로 저희 팀에 대해 구구절절 소개해드리겠습니다. 
 
 음악 들으면서 보세요
+
 [![음악](https://img.youtube.com/vi/Bcuv97cpeEc/0.jpg)](https://www.youtube.com/watch?v=Bcuv97cpeEc)
 
 ## 5팀 소개 TMI
