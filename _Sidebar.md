@@ -56,6 +56,8 @@ ___
 
 ---
 
+#### [🤦 문제 해결 과정 🙆](https://github.com/boostcamp-2020/IssueTracker-05/wiki/%EB%AC%B8%EC%A0%9C-%EC%83%81%ED%99%A9%EA%B3%BC-%ED%95%B4%EA%B2%B0-%EA%B3%BC%EC%A0%95)
+
 #### [✏️ 참고 문서 ✏️](https://github.com/boostcamp-2020/IssueTracker-05/wiki/%EC%B0%B8%EA%B3%A0%EB%AC%B8%EC%84%9C)
 
 #### [🧧 학습 정리 🧧](https://github.com/boostcamp-2020/IssueTracker-05/wiki/%EC%A7%81%EC%A0%91-%EC%9E%91%EC%84%B1%ED%95%9C-%EB%AC%B8%EC%84%9C)
