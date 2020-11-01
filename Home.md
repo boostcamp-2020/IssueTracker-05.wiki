@@ -129,6 +129,13 @@
 
 <br>
 
+## 문제 해결 과정 🤓
+개발 중에 다양하게 발생하는 고민 사항, 문제 사항 그리고 그 해결 과정들을 기록합니다. 이러한 기록은 프로젝트를 되돌아 볼 때 유용하게 사용될 수 있습니다. 
+
+- [문제 해결 과정](https://github.com/boostcamp-2020/IssueTracker-05/wiki/%EB%AC%B8%EC%A0%9C-%EC%83%81%ED%99%A9%EA%B3%BC-%ED%95%B4%EA%B2%B0-%EA%B3%BC%EC%A0%95)
+
+<br>
+
 ## 회의 템플릿 🖼
 
 - [데일리 회고](https://github.com/boostcamp-2020/IssueTracker-05/wiki/%EB%8D%B0%EC%9D%BC%EB%A6%AC-%ED%9A%8C%EA%B3%A0-%ED%85%9C%ED%94%8C%EB%A6%BF)
