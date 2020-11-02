@@ -61,7 +61,7 @@ ___
 <details><summary> Week 2 </summary>
 <p>
 
-- [Day 06]()
+- [Day 06](https://github.com/boostcamp-2020/IssueTracker-05/wiki/Day06-%ED%9A%8C%EA%B3%A0)
 - [Day 07]()
 - [Day 08]()
 - [Day 09]()
