@@ -872,7 +872,7 @@
 #### 5-2. 댓글 수정
 | Method   | URI      | Description |
 | -------- | -------- | ----------- |
-| PATCH    | api/comment/:id | 특정 마일스톤을 수정한다. |
+| PATCH    | api/comment/:id | 특정 댓글을 수정한다. |
 
 **Request**
 ```json=
@@ -903,7 +903,7 @@
 #### 5-3. 댓글 삭제
 | Method   | URI      | Description |
 | -------- | -------- | ----------- |
-| DELETE   | api/comment/:id | 특정 마일스톤을 삭제한다. |
+| DELETE   | api/comment/:id | 특정 댓글을 삭제한다. |
 
 **Request**
 ```json=
