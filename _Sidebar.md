@@ -8,6 +8,43 @@
 
 ___
 
+#### 🎃 데일리 스크럼 🎃
+
+<details><summary> Week 1 </summary>
+<p>
+
+- [Day 02](https://github.com/boostcamp-2020/IssueTracker-05/wiki/Day02-%EC%8A%A4%ED%81%AC%EB%9F%BC)
+- [Day 03](https://github.com/boostcamp-2020/IssueTracker-05/wiki/Day03-%EC%8A%A4%ED%81%AC%EB%9F%BC)
+- [Day 04](https://github.com/boostcamp-2020/IssueTracker-05/wiki/Day04-%EC%8A%A4%ED%81%AC%EB%9F%BC)
+- [Day 05]()
+
+</p>
+</details>
+
+<details><summary> Week 2 </summary>
+<p>
+
+- [Day 06]()
+- [Day 07]()
+- [Day 08]()
+- [Day 09]()
+- [Day 10]()
+
+</p>
+</details>
+
+<details><summary> Week 3 </summary>
+<p>
+
+- [Day 11]()
+- [Day 12]()
+- [Day 13]()
+- [Day 14]()
+- [Day 15]()
+
+</p>
+</details>
+
 #### 🎈 데일리 회고 🎈
 
 <details><summary> Week 1 </summary>
@@ -21,14 +58,26 @@ ___
 </p>
 </details>
 
-#### 🎃 데일리 스크럼 🎃
-
-<details><summary> Week 1 </summary>
+<details><summary> Week 2 </summary>
 <p>
 
-- [Day 02](https://github.com/boostcamp-2020/IssueTracker-05/wiki/Day02-%EC%8A%A4%ED%81%AC%EB%9F%BC)
-- [Day 03](https://github.com/boostcamp-2020/IssueTracker-05/wiki/Day03-%EC%8A%A4%ED%81%AC%EB%9F%BC)
-- [Day 04](https://github.com/boostcamp-2020/IssueTracker-05/wiki/Day04-%EC%8A%A4%ED%81%AC%EB%9F%BC)
+- [Day 06]()
+- [Day 07]()
+- [Day 08]()
+- [Day 09]()
+- [Day 10]()
+
+</p>
+</details>
+
+<details><summary> Week 3 </summary>
+<p>
+
+- [Day 11]()
+- [Day 12]()
+- [Day 13]()
+- [Day 14]()
+- [Day 15]()
 
 </p>
 </details>
