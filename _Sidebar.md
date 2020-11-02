@@ -82,6 +82,10 @@ ___
 </p>
 </details>
 
+#### 🎏 스프린트 계획 회의 🎏
+
+- [Week 1]()
+
 #### 💻 주간 개발 진행 💻
 
 <details><summary> Week 1 </summary>
