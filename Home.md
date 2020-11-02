@@ -93,6 +93,7 @@
 
 - 프로젝트 분석
     - [Backlog](https://docs.google.com/spreadsheets/d/1b-VofzGHSOVnBWABg0ouAjqW2dhDYXcouFnjbKV5CNI/edit#gid=0)
+    - [사용자 스토리/테스트 요구 조건](https://github.com/boostcamp-2020/IssueTracker-05/wiki/%5B%EA%B8%B0%ED%9A%8D-%EB%B6%84%EC%84%9D%5D--%EC%9A%94%EA%B5%AC-%EC%A1%B0%EA%B1%B4,-%ED%85%8C%EC%8A%A4%ED%8A%B8-%EC%A1%B0%EA%B1%B4)
 
 <br>
 
