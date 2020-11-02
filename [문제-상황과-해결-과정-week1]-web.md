@@ -7,11 +7,11 @@ web 팀원: J005_강석민, J131_윤현우, J214_한상욱
     - Passport-Github를 통해 OAuth 로그인을 구현할 예정이였다.
 
 - 문제 상황
-    - Github-OAuth 를 잘 받지만, Response를 보내지 못하는 상황이였다.
+    - Github-OAuth를 잘 받지만, Response를 보내지 못하는 상황이였다.
 
 - 해결
-    - 기본적으로 Session = true 로 설정되어 있는 걸 확인하지 못했다.
-    - Session = false로 재 설정하고 콜백함수를 설정하였다.
+    - 기본적으로 `Session = true` 로 설정되어 있는 걸 확인하지 못했다.
+    - `Session = false`로 재설정하고 콜백함수를 설정하였다.
 
 ## 사건
 - 처음 계획
