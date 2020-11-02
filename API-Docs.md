@@ -847,6 +847,7 @@
 **Request**
 ```json=
 {
+    "iid": "[댓글을 달 issue ID]",
     "nickname": "[댓글을 작성한 유저 닉네임]",
     "comment": "[입력한 댓글 내용]"
 }
