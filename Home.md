@@ -100,7 +100,15 @@
 
 멋진 사나이들과 함께하는 소중한 하루 하루를 기록합니다.
 
-- 데일리 회고
+- 개발 진행 과정
+
+|주차|월|화|수|목|금|
+|-|-|-|-|-|-|
+|1주차|[Day 01](https://github.com/boostcamp-2020/IssueTracker-05/wiki/Day01-%EA%B0%9C%EB%B0%9C) |[Day 02](https://github.com/boostcamp-2020/IssueTracker-05/wiki/Day02-%EA%B0%9C%EB%B0%9C)|[Day 03](https://github.com/boostcamp-2020/IssueTracker-05/wiki/Day03-%EA%B0%9C%EB%B0%9C)|[Day 04](https://github.com/boostcamp-2020/IssueTracker-05/wiki/Day04-%EA%B0%9C%EB%B0%9C)|[Day 05]()|
+|2주차|[Day 06]()|Day 07|Day 08|Day 09|Day 10|
+|3주차|Day 11|Day 12|Day 13|Day 14|Day 15|
+
+- 데일리 스크럼
 
 |주차|월|화|수|목|금|
 |-|-|-|-|-|-|
@@ -108,11 +116,11 @@
 |2주차|[Day 06](https://github.com/boostcamp-2020/IssueTracker-05/wiki/Day-06-%EC%8A%A4%ED%81%AC%EB%9F%BC)|Day 07|Day 08|Day 09|Day 10|
 |3주차|Day 11|Day 12|Day 13|Day 14|Day 15|
 
-- 개발 진행 과정
+- 데일리 회고
 
 |주차|월|화|수|목|금|
 |-|-|-|-|-|-|
-|1주차|[Day 01](https://github.com/boostcamp-2020/IssueTracker-05/wiki/Day01-%EA%B0%9C%EB%B0%9C) |[Day 02](https://github.com/boostcamp-2020/IssueTracker-05/wiki/Day02-%EA%B0%9C%EB%B0%9C)|[Day 03](https://github.com/boostcamp-2020/IssueTracker-05/wiki/Day03-%EA%B0%9C%EB%B0%9C)|[Day 04](https://github.com/boostcamp-2020/IssueTracker-05/wiki/Day04-%EA%B0%9C%EB%B0%9C)|[Day 05]()|
+|1주차|[Day01](https://github.com/boostcamp-2020/IssueTracker-05/wiki/Day01-%ED%9A%8C%EA%B3%A0)|[Day 02](https://github.com/boostcamp-2020/IssueTracker-05/wiki/Day02-%ED%9A%8C%EA%B3%A0)|[Day 03](https://github.com/boostcamp-2020/IssueTracker-05/wiki/Day03-%ED%9A%8C%EA%B3%A0)|[Day 04](https://github.com/boostcamp-2020/IssueTracker-05/wiki/Day04-%ED%9A%8C%EA%B3%A0)|[Day 05]()|
 |2주차|[Day 06]()|Day 07|Day 08|Day 09|Day 10|
 |3주차|Day 11|Day 12|Day 13|Day 14|Day 15|
 
