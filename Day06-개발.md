@@ -45,3 +45,19 @@
     - milestone
 
 ### iOS
+- 사용하지 않는 라이브러리 제거 
+    - RxSwift
+    - RxCocoa
+    - then 
+    - Kingfisher
+
+- RxSwift로 바인딩 된 코드 Bindable로 수정 
+    - 로그인 화면 수정
+    - 이슈 목록 검색 화면 수정
+    - 짝코딩을 통해 MVVM 아키텍처 학습
+
+- UI 
+    - 회원 가입 화면 추가
+    - 마일 스톤 목록 화면 콜렉션 뷰 추가 
+    - 이슈 목록 화면 UI 개선 
+    - 이슈 목록 화면을 navigation에 embed
