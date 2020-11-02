@@ -17,7 +17,7 @@
 
 | Method   | URI      | Description |
 | -------- | -------- | ----------- |
-| GET      | api/issue | 이슈 목록을 불러온다. |
+| GET      | api/issue/?page= | 특정 페이지의 이슈 목록을 불러온다. |
 | GET      | api/issue/:id | 특정 이슈를 불러온다. |
 | POST     | api/issue | 새로운 이슈를 생성한다. |
 | PATCH    | api/issue/:id | 특정 이슈를 수정한다. |
@@ -230,7 +230,7 @@
 
 | Method   | URI      | Description |
 | -------- | -------- | ----------- |
-| GET      | api/issue | 이슈 목록을 불러온다. |
+| GET      | api/issue/?page= | 특정 페이지의 이슈 목록을 불러온다. |
 
 **Request**
 ```json=
