@@ -99,7 +99,7 @@ ___
 <p>
 
 - [Day 06](https://github.com/boostcamp-2020/IssueTracker-05/wiki/Day06-%EA%B0%9C%EB%B0%9C)
-- [Day 07]()
+- [Day 07](https://github.com/boostcamp-2020/IssueTracker-05/wiki/Day07-%EA%B0%9C%EB%B0%9C)
 - [Day 08]()
 - [Day 09]()
 
