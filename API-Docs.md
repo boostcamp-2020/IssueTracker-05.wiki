@@ -274,7 +274,7 @@
 ```json=
 { 
     "iid": "[이슈 아이디]",
-    "is_open": "[열려있는 이슈인지 여부]", 
+    "isOpen": "[열려있는 이슈인지 여부]", 
     "label": null or [
         {
             "name": "[레이블 이름]",
@@ -296,7 +296,7 @@
         }
     },
     "author": "[이슈 작성자]",
-    "assginees": null or [
+    "assignees": null or [
         {
             "uid": "[유저 식별번호]"
         },
@@ -307,7 +307,7 @@
 // 예시
 {
     "iid": 1,
-    "is_open": true, 
+    "isOpen": true, 
     "label": [
         {
             "name": "backend",
@@ -321,7 +321,7 @@
     "closedAt": null,
     "milestone": null,
     "author": "test",
-    "assginees": [
+    "assignees": [
         {
             "uid": "1"
         },
@@ -361,7 +361,7 @@
         ...
     ],
     "mid": null or "[마일스톤 번호]",
-    "assginees": null or [
+    "assignees": null or [
         {
             "uid": "[유저 식별번호]"
         },
@@ -409,7 +409,7 @@
         ...
     ],
     "mid": null or "[마일스톤 번호]",
-    "assginees": null or [
+    "assignees": null or [
         {
             "uid": "[유저 식별번호]"
         },
@@ -660,29 +660,29 @@
     "milestones": [
         {
             "mid": "[등록된 마일스톤 아이디]",
-            "is_open": "[마일스톤 오픈/클로즈 여부]",
+            "isOpen": "[마일스톤 오픈/클로즈 여부]",
             "title": "[마일스톤 제목]",
-            "due_data": null or "[마일스톤 마무리 날짜]",
+            "dueDate": null or "[마일스톤 마무리 날짜]",
             "content": null or "[마일스톤 내용]",
             "issues": {
                 "open" : integer,
                 "close" : integer,
             }
-            "created_at": "[마일스톤 처음 작성된 날짜]",
-            "updated_at": "[마일스톤 수정 날짜]", 
+            "createdAt": "[마일스톤 처음 작성된 날짜]",
+            "updatedAt": "[마일스톤 수정 날짜]", 
         },
         {
             "mid": "[등록된 마일스톤 아이디]",
-            "is_open": "[마일스톤 오픈/클로즈 여부]",
+            "isOpen": "[마일스톤 오픈/클로즈 여부]",
             "title": "[마일스톤 제목]",
-            "due_data": null or "[마일스톤 마무리 날짜]",
+            "dueDate": null or "[마일스톤 마무리 날짜]",
             "content": null or "[마일스톤 내용]",
             "issues": {
                 "open" : integer,
                 "close" : integer,
             }
-            "created_at": "[마일스톤 처음 작성된 날짜]",
-            "updated_at": "[마일스톤 수정 날짜]", 
+            "createdAt": "[마일스톤 처음 작성된 날짜]",
+            "updatedAt": "[마일스톤 수정 날짜]", 
         },
         ...
     ]
@@ -716,16 +716,16 @@
 ```json=
 {
     "mid": "[등록된 마일스톤 아이디]",
-    "is_open": "[마일스톤 오픈/클로즈 여부]",
+    "isOpen": "[마일스톤 오픈/클로즈 여부]",
     "title": "[마일스톤 제목]",
-    "due_data": null or "[마일스톤 마무리 날짜]",
+    "dueDate": null or "[마일스톤 마무리 날짜]",
     "content": null or "[마일스톤 내용]",
     "issues": {
         "open" : integer,
         "close" : integer,
     }
-    "created_at": "[마일스톤 처음 작성된 날짜]",
-    "updated_at": "[마일스톤 수정 날짜]", 
+    "createdAt": "[마일스톤 처음 작성된 날짜]",
+    "updatedAt": "[마일스톤 수정 날짜]", 
         
 }
 // status 400
@@ -750,7 +750,7 @@
 ```json=
 {
     "title": "제목",
-    "due_date": null or "마감일",
+    "dueDate": null or "마감일",
     "content": null or "내용"
 }
 ```
@@ -781,7 +781,7 @@
 ```json=
 {
     "title": "제목",
-    "due_date": null or "마감일",
+    "dueDate": null or "마감일",
     "content": null or "내용"
 }
 ```
