@@ -24,7 +24,7 @@ ___
 <details><summary> Week 2 </summary>
 <p>
 
-- [Day 06](https://github.com/boostcamp-2020/IssueTracker-05/wiki/Day-06-%EC%8A%A4%ED%81%AC%EB%9F%BC)
+- [Day 06](https://github.com/boostcamp-2020/IssueTracker-05/wiki/Day06-%EC%8A%A4%ED%81%AC%EB%9F%BC)
 - [Day 07]()
 - [Day 08]()
 - [Day 09]()
