@@ -1,0 +1,18 @@
+## Day7 - 2020.11.03(화)
+
+### Web
+
+- Apple OAuth를 통한 로그인 및 회원가입 기능 구현
+- 이슈 update API 구현
+    - content, title, isOpen, mid 등 issue 테이블 내에 있는 속성들을 수정하는 기능 구현
+    - 이슈에 할당되어 있는 label이 수정되었을 때 issue_label 관계 테이블 내의 레코드를 추가, 삭제하는 기능 구현
+    - 이슈에 할당되어 있는 assignee가 수정되었을 때 issue_assignee 관계 테이블 내의 레코드를 추가, 삭제하는 기능 구현
+    - 위 기능들을 테스트하는 테스트 코드 작성
+- 이슈 필터링 기능 구현중
+- 새로운 이슈를 생성할 때 이미지를 업로드하는 기능 구현 및 테스트 코드 작성
+- 가입되어 있는 user의 정보(uid, userId, nickname) read API 구현
+    - 이슈 생성 시 우측 사이드바에 assignees를 설정해줄 때, 이슈 필터링 기능의 author를 설정해줄 때 사용
+
+### iOS
+
+- TBA
