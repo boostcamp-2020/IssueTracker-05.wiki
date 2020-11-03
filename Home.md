@@ -122,7 +122,7 @@
 |주차|월|화|수|목|금|
 |-|-|-|-|-|-|
 |1주차|[Day01](https://github.com/boostcamp-2020/IssueTracker-05/wiki/Day01-%ED%9A%8C%EA%B3%A0)|[Day 02](https://github.com/boostcamp-2020/IssueTracker-05/wiki/Day02-%ED%9A%8C%EA%B3%A0)|[Day 03](https://github.com/boostcamp-2020/IssueTracker-05/wiki/Day03-%ED%9A%8C%EA%B3%A0)|[Day 04](https://github.com/boostcamp-2020/IssueTracker-05/wiki/Day04-%ED%9A%8C%EA%B3%A0)|Day 05|
-|2주차|[Day 06](https://github.com/boostcamp-2020/IssueTracker-05/wiki/Day06-%ED%9A%8C%EA%B3%A0)|[Day 07](https://github.com/boostcamp-2020/IssueTracker-05/wiki/Day07-%ED%9A%8C%EA%B3%A0)|Day 08|Day 09|Day 10|
+|2주차|[Day 06](https://github.com/boostcamp-2020/IssueTracker-05/wiki/Day06-%ED%9A%8C%EA%B3%A0)|[Day 07](https://github.com/boostcamp-2020/IssueTracker-05/wiki/Day07-%EA%B0%9C%EB%B0%9C)|Day 08|Day 09|Day 10|
 |3주차|Day 11|Day 12|Day 13|Day 14|Day 15|
 
 - 위클리 팀 회고 
