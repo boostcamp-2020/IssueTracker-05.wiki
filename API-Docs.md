@@ -298,8 +298,7 @@
     "author": "[이슈 작성자]",
     "assginees": null or [
         {
-            "uid": "[유저 식별번호]",
-            "nickname": "[유저의 닉네임]"
+            "uid": "[유저 식별번호]"
         },
         ...
     ]
@@ -324,12 +323,10 @@
     "author": "test",
     "assginees": [
         {
-            "uid": "1",
-            "nickname": "test1_nickname"
+            "uid": "1"
         },
         {
-            "uid": "2",
-            "nickname": "test2_nickname"
+            "uid": "2"
         }
     ]
 }
@@ -366,8 +363,7 @@
     "mid": null or "[마일스톤 번호]",
     "assginees": null or [
         {
-            "uid": "[유저 식별번호]",
-            "nickname": "[유저의 닉네임]"
+            "uid": "[유저 식별번호]"
         },
         ...
     ]
@@ -415,8 +411,7 @@
     "mid": null or "[마일스톤 번호]",
     "assginees": null or [
         {
-            "uid": "[유저 식별번호]",
-            "nickname": "[유저의 닉네임]"
+            "uid": "[유저 식별번호]"
         },
         ...
     ]
