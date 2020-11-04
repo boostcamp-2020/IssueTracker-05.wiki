@@ -35,8 +35,3 @@
     - 이슈 목록 API 호출 추가
     - searchBar cancel button 표시(입력 완료 후에도 활성화를 위해 key value 사용
     - Issue detail, creation, filter 뷰 그룹 정리, 기본 파일 추가
-
-검색창 입력 시작 -> issueResultViewController에서 searchViewController로 변경, cancel 버튼 노출
-입력 중 -> 문자 입력할 때 마다 searchViewController에서 검색 결과 노출
-검색 완료 -> searchViewController에서 다시 issueResultViewController로 변경, 검색 결과만 표시
-취소 버튼 터치 -> issueResultViewController에 모든 이슈 목록 표시, cancel 버튼 제거
