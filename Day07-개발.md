@@ -26,7 +26,17 @@
 
 - 로컬 회원 가입, 로그인 구현
     - 회원 가입 UI 구성 
-    - 회원 가입 및 로그인 API를 활용해서 서버와 통신, JWT 및 user 정보 수신하여 UserDefaults 에 저장 
-    - 
+    - 회원 가입 및 로그인 API를 활용해서 서버와 통신, `JWT` 및 user 정보 수신하여 `UserDefaults` 에 저장 
+    - 이후 접속 시 `UserDefaults` 에서 Token 존재 여부 확인 후 화면 분기
 - 이슈 리스트 화면 표시
-    - 
+    - 이슈 목록 UI 변경(cell 간격, 내부 레이아웃 변경, +버튼 이미지 확대)
+    - 셀 애니메이션 추가
+    - 이슈 목록 뷰모델 수정
+    - 이슈 목록 API 호출 추가
+    - searchBar cancel button 표시(입력 완료 후에도 활성화를 위해 key value 사용
+    - Issue detail, creation, filter 뷰 그룹 정리, 기본 파일 추가
+
+검색창 입력 시작 -> issueResultViewController에서 searchViewController로 변경, cancel 버튼 노출
+입력 중 -> 문자 입력할 때 마다 searchViewController에서 검색 결과 노출
+검색 완료 -> searchViewController에서 다시 issueResultViewController로 변경, 검색 결과만 표시
+취소 버튼 터치 -> issueResultViewController에 모든 이슈 목록 표시, cancel 버튼 제거
