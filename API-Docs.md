@@ -1086,16 +1086,10 @@ input type="file" name="img"
 // status 200
 {
     {
-        "uid": 13,
-        "userId": "testId",
-        "nickname": "Jungrae Cho",
-        "image": '이미지 URL'
-    },
-    {
-        "uid": 14,
-        "userId": "testId",
-        "nickname": "Jungrae Cho",
-        "image": '이미지 URL'
+        "uid": "[사용자의 식별 번호]",
+        "userId": "[사용자의 아이디]",
+        "nickname": "[사용자의 닉네임]",
+        "image": "[이미지 URL]"
     },
     ...
 }
