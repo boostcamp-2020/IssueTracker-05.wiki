@@ -17,9 +17,9 @@
 
 | Method   | URI      | Description |
 | -------- | -------- | ----------- |
-| GET      | api/issue/?page= | 특정 페이지의 이슈 목록을 불러온다. |
+| GET      | api/issue/?page= | 특정 페이지의 이슈 목록을 불러온다. page=`0 or undefined`일 경우, 전체 이슈 목록을 불러온다.|
 | GET      | api/issue/:id | 특정 이슈를 불러온다. |
-| POST     | api/issue | 새로운 이슈를 생성한다. |
+| POST     | api/issue | 새로운 이슈를 생성한다. | 
 | PATCH    | api/issue/:id | 특정 이슈를 수정한다. |
 | DELETE   | api/issue/:id | 특정 이슈를 삭제한다. |
 
@@ -48,8 +48,13 @@
 | Method   | URI      | Description |
 | -------- | -------- | ----------- |
 | POST     | api/comment | 새로운 댓글을 생성한다. |
-| PATCH    | api/comment/:id | 특정 마일스톤을 수정한다. |
-| DELETE   | api/comment/:id | 특정 마일스톤을 삭제한다. |
+| PATCH    | api/comment/:id | 특정 댓글을 수정한다. |
+| DELETE   | api/comment/:id | 특정 댓글을 삭제한다. |
+
+#### [User]()
+| Method   | URI      | Description |
+| -------- | -------- | ----------- |
+| GET      | api/user | 유저 정보를 받아온다. |
 
 <br>
 
@@ -57,9 +62,9 @@
 
 #### 1-1. Local Login
 
-| Method | URI         | description                                    |
-| ------ | ----------- | ------------------------------------------- |
-|  POST  | api/login/local |회원가입으로 가입된 로컬 회원의 로그인  |
+| Method | URI             | description                             |
+| ------ | -----------     | --------------------------------------- |
+|  POST  | api/login/local |회원가입으로 가입된 로컬 회원의 로그인        |
 
 **Request**
 ```json=
@@ -100,7 +105,7 @@
 
 <br>
 
-#### 1-2. Github Login
+#### 1-2. Github Login (web)
 
 | Method | URI         | description                                    |
 | ------ | ----------- | ------------------------------------------- |
@@ -127,24 +132,42 @@
 
 <br>
 
-#### 1-3. Apple Login
+#### 1-3. Github Login (iOS)
 
 | Method | URI         | description                                    |
 | ------ | ----------- | ------------------------------------------- |
-|  GET   | api/login/apple | apple OAuth를 활용한 회원의 로그인 |
+|  GET   | api/login/github | github OAuth를 활용한 회원의 로그인 |
 
 **Request**
 ```json=
 {
-   
+   "token": [accessToken]
 }
 ```
 
 **Response**
 ```json=
 {
-
+    "user": [유저의 정보],
+    "token": [접근 토큰]
 }
+
+// 예시 id: "test", password: 해쉬값
+
+{
+  "user": {
+    "uid": 1,
+    "userId": "test",
+    "password": null,
+    "nickname": "test_nickname",
+    "OAuth": true,
+    "resourceServer": "github",
+    "createdAt": "2020-10-29T05:49:17.000Z",
+    "updatedAt": "2020-10-29T05:49:17.000Z"
+  },
+  "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1aWQiOjIsInVzZXJJZCI6InRlc3RzZHNkczEyMTIiLCJwYXNzd29yZCI6IiQyYiQxMiRQQi5nV21oZFVMT0p1L0E3bGRmQnBPMGVRR0Ywcjk1cHRialR3bFdUWnBzZTRxZkIvWlFjbSIsIm5pY2tuYW1lIjoidGVzdF9uaWNrbmFtZSIsIk9BdXRoIjpmYWxzZSwicmVzb3VyY2VTZXJ2ZXIiOiJsb2NhbCIsImNyZWF0ZWRBdCI6IjIwMjAtMTAtMjlUMDU6NDk6MTcuMDAwWiIsInVwZGF0ZWRBdCI6IjIwMjAtMTAtMjlUMDU6NDk6MTcuMDAwWiIsImlhdCI6MTYwNDAyMTY5MH0.vTY-UuBtctMceP8xfnBbqZsDlg3kz-8rTyMkwCpIl4o"
+}
+
 ```
 
 | Code | Description |
@@ -226,27 +249,65 @@
 
 ### 2.issue
 
-#### 2-1. 등록된 이슈 목록 불러오기 (클라이언트 사이드 렌더링)
+#### 2-1. 등록된 이슈 목록 불러오기
 
 | Method   | URI      | Description |
 | -------- | -------- | ----------- |
-| GET      | api/issue/?page= | 특정 페이지의 이슈 목록을 불러온다. |
+| GET      | api/issue/?page= | 특정 페이지의 이슈 목록을 불러온다. page=`0 or undefined`일 경우, 전체 이슈 목록을 불러온다.|
 
 **Request**
 ```json=
-{
-    
-}
+{}
 ```
 
 **Response**
 ```json=
 {
-    { 이슈 내용1 },
-    { 이슈 내용2 },
-    { 이슈 내용3 }, 
-    ... ,
-    { 이슈 내용 마지막 }
+    {
+        "iid": "[이슈 아이디]",
+        "isOpen": "[열려있는 이슈인지 여부]", 
+        "title": "[이슈 제목]",
+        "createdAt": "[이슈가 만들어진 일시]",
+        "closedAt": null or "[이슈가 닫힌 일시]",
+        "user": {
+            "uid": "[이슈를 작성한 유저 식별 번호]",
+            "userId": "[이슈를 작성한 유저 아이디]",
+            "nickname": "[이슈를 작성한 유저 닉네임]",
+            "image": "[이슈를 작성한 유저의 프로필사진 링크]"
+        },
+        "comments": [] or [
+            {
+                "cid": "[댓글 식별 번호]",
+            },
+            ...
+        ],
+        "assignees": [] or [
+            {
+                "uid": "[assignee로 지정된 유저 식별 번호]",
+                "userId": "[assignee로 지정된 유저 아이디]",
+                "nickname": "[assignee로 지정된 유저 닉네임]",
+                "image": "[assignee로 지정된 유저의 프로필사진 링크]"
+            },
+            ...
+        ],
+        "labels": [] or [
+            {
+                "name": "[레이블 이름]",
+                "color": "[레이블 색상]"
+            },
+            ...
+        ],
+        "milestone": null or {
+            "mid": "[마일스톤 식별 번호]",
+            "title": "[마일스톤 제목]",
+            "issues": [
+                {
+                    "isOpen": "[할당되어 있는 이슈가 닫혀있는지 여부]"
+                },
+                ...
+            ]
+        }
+    } 
 }
 ```
 
@@ -261,13 +322,11 @@
 
 | Method   | URI      | Description |
 | -------- | -------- | ----------- |
-| GET      | api/issue/:id | 특정 이슈를 불러온다. |
+| GET      | api/issue/:id | 특정 번호의 이슈를 불러온다. |
 
 **Request**
 ```json=
-{
-    "issueID": "[클릭한 이슈 아이디]"
-}
+{}
 ```
 
 **Response**
@@ -275,60 +334,56 @@
 { 
     "iid": "[이슈 아이디]",
     "isOpen": "[열려있는 이슈인지 여부]", 
-    "label": null or [
-        {
-            "name": "[레이블 이름]",
-            "color": "[레이블 색상]",
-            "desc": "[레이블 설명]"
-        },
-        ...
-    ],
-    "title": "[이슈 타이틀]",
+    "title": "[이슈 제목]",
     "content": null or "[이슈 내용]",
     "createdAt": "[이슈가 만들어진 일시]",
     "closedAt": null or "[이슈가 닫힌 일시]",
-    "milestone": null or {
-        "mid": "[마일스톤 번호]",
-        "title": "[마일스톤 제목]",
-        "issues": {
-            "open": integer,
-            "close": integer
-        }
+    "user": {
+        "uid": "[이슈를 작성한 유저 식별 번호]",
+        "userId": "[이슈를 작성한 유저 아이디]",
+        "nickname": "[이슈를 작성한 유저 닉네임]",
+        "image": "[이슈를 작성한 유저의 프로필사진 링크]"
     },
-    "author": "[이슈 작성자]",
-    "assignees": null or [
+    "comments": [] or [
         {
-            "uid": "[유저 식별번호]"
+            "cid": "[댓글 식별 번호]",
+            "content": "[댓글 내용]",
+            "createdAt": "[댓글이 작성된 일시]",
+            "user": {
+                "uid": "[댓글을 작성한 유저 식별 번호]",
+                "userId": "[댓글을 작성한 유저 아이디]",
+                "nickname": "[댓글을 작성한 유저 닉네임]",
+                "image": "[댓글을 작성한 유저의 프로필사진 링크]"
+            }
         },
         ...
-    ]
-}
-
-// 예시
-{
-    "iid": 1,
-    "isOpen": true, 
-    "label": [
-        {
-            "name": "backend",
-            "color": "#fff",
-            "desc": "백엔드 설계"
-        }
     ],
-    "title": "test_title",
-    "content": "test_contents",
-    "createdAt": "2020-10-29 14:49:17",
-    "closedAt": null,
-    "milestone": null,
-    "author": "test",
-    "assignees": [
+    "assignees": [] or [
         {
-            "uid": "1"
+            "uid": "[assignee로 지정된 유저 식별 번호]",
+            "userId": "[assignee로 지정된 유저 아이디]",
+            "nickname": "[assignee로 지정된 유저 닉네임]",
+            "image": "[assignee로 지정된 유저의 프로필사진 링크]"
         },
+        ...
+    ],
+    "labels": [] or [
         {
-            "uid": "2"
-        }
-    ]
+            "name": "[레이블 이름]",
+            "color": "[레이블 색상]"
+        },
+        ...
+    ],
+    "milestone": null or {
+        "mid": "[마일스톤 식별 번호]",
+        "title": "[마일스톤 제목]",
+        "issues": [
+            {
+                "isOpen": "[할당되어 있는 이슈가 닫혀있는지 여부]"
+            },
+            ...
+        ]
+    }
 }
 
 ```
@@ -351,19 +406,17 @@
 {
     "title": "[이슈 타이틀]",
     "content": null or "[이슈 내용]",
-    "author": "[이슈 작성자]",
-    "label": null or [
+    "uid": "[이슈를 작성한 사용자 식별 번호]",
+    "labels": null or [
         {
             "name": "[레이블 이름]",
-            "color": "[레이블 색상]",
-            "desc": "[레이블 설명]"
         },
         ...
     ],
-    "mid": null or "[마일스톤 번호]",
+    "mid": null or [마일스톤 번호],
     "assignees": null or [
         {
-            "uid": "[유저 식별번호]"
+            "uid": [유저 식별번호]
         },
         ...
     ]
@@ -392,26 +445,25 @@
 
 | Method   | URI      | Description |
 | -------- | -------- | ----------- |
-| PATCH    | api/issue/:id | 특정 이슈를 수정한다. |
+| PATCH    | api/issue/:id | 특정 이슈를 수정한다. (수정한 항목만 보낸다.) |
 
 **Request**
 ```json=
 {
-    "title": "[이슈 타이틀]",
-    "content": null or "[이슈 내용]",
-    "author": "[이슈 작성자]",
-    "label": null or [
+    "isOpen": "[이슈의 오픈 여부]" // true: open, false: close
+    "title": "[변경할 이슈의 제목]"
+    "content": "[변경할 이슈의 내용]",
+    "labels": [
         {
             "name": "[레이블 이름]",
-            "color": "[레이블 색상]",
-            "desc": "[레이블 설명]"
+            "state": "[레이블이 생길 것인지, 없어질 것인지 여부]" // true: insert, false: delete
         },
         ...
     ],
-    "mid": null or "[마일스톤 번호]",
-    "assignees": null or [
+    "assignees": [
         {
-            "uid": "[유저 식별번호]"
+            "uid": "[assignee로 지정된 사용자 식별 번호]",
+            "state": "[해당 사용자가 assignee에 추가될 것인지, assignee에서 빠질 것인지 여부]" // true: insert, false: delete
         },
         ...
     ]
@@ -443,9 +495,7 @@
 
 **Request**
 ```json=
-{
-    "iid": "[이슈 아이디]"
-}
+{}
 ```
 
 **Response**
@@ -463,6 +513,32 @@
 | ---- | ----------- |
 | 200  | 이슈 삭제 성공 |
 | 400  | 이슈 삭제 실패 |
+
+<br>
+
+#### 2-6. 이미지 업로드 
+| Method   | URI      | Description |
+| -------- | -------- | ----------- |
+| POST      | api/image/upload | 이미지 URL을 반환한다. |
+
+**Request**
+```json=
+input type="file" name="img"
+```
+**Response**
+```json=
+// status 200
+{
+    "link": "image URL"
+}
+// status 400
+{}
+```
+
+| Code | Description |
+| ---- | ----------- |
+| 200  | 이미지 주소 반환 |
+| 400  | 이미지 업로드 실패 |
 
 <br>
 
@@ -488,18 +564,24 @@
         {
             "name": "이름1",
             "color": "색상1",
-            "desc": "설명1"
+            "desc": "설명1",
+            "createdAt": "처음 생성한 날짜",
+            "updatedAt": "마지막 수정 날짜",
         },
         {
             "name": "이름2",
             "color": "색상2",
-            "desc": "설명2"
+            "desc": "설명2",
+            "createdAt": "처음 생성한 날짜",
+            "updatedAt": "마지막 수정 날짜",
         }.
         ... ,
         {
             "name": "이름 마지막",
             "color": "색상 마지막",
-            "desc": "설명 마지막"
+            "desc": "설명 마지막",
+            "createdAt": "처음 생성한 날짜",
+            "updatedAt": "마지막 수정 날짜",
         }
     ]
 }
@@ -519,7 +601,7 @@
 #### 3-2. 원하는 레이블 불러오기
 | Method   | URI      | Description |
 | -------- | -------- | ----------- |
-| GET      | api/label/:id | 특정 레이블을 가져온다. |
+| GET      | api/label/:name | 특정 레이블을 가져온다. |
 
 **Request**
 ```json=
@@ -534,7 +616,9 @@
 {
     "name": "이름1",
     "color": "색상1",
-    "desc": "설명1"
+    "desc": "설명1",
+    "createdAt": "처음 생성한 날짜",
+    "updatedAt": "마지막 수정 날짜",
 }
 // status 400
 {
@@ -558,8 +642,8 @@
 ```json=
 {
     name: "[현재 입력한 레이블 명]",
-    desc: "[현재 입력한 레이블에 대한 설명]",
-    color: "[레이블에 넣을 색깔]"
+    desc: null or "[현재 입력한 레이블에 대한 설명]",
+    color: "[레이블 색상]"
 }
 ```
 
@@ -583,14 +667,14 @@
 #### 3-4. 원하는 레이블 수정하기
 | Method   | URI      | Description |
 | -------- | -------- | ----------- |
-| PATCH    | api/label/:id | 특정 레이블을 수정한다. |
+| PATCH    | api/label/:name | 특정 레이블을 수정한다.(수정한 항목만 보낸다.) |
 
 **Request**
 ```json=
 {
-    "name": "[수정한 이름]",
-    "color": "[수정한 색상]",
-    "desc": "[수정한 설명]"
+    "name": "[수정한 레이블 이름]",
+    "color": "[수정한 레이블 색상]",
+    "desc": "[수정한 레이블 설명]"
 }
 ```
 
@@ -614,13 +698,11 @@
 #### 3-5. 원하는 레이블 삭제하기
 | Method   | URI      | Description |
 | -------- | -------- | ----------- |
-| DELETE   | api/label/:id | 특정 레이블을 삭제한다. |
+| DELETE   | api/label/:name | 특정 레이블을 삭제한다. |
 
 **Request**
 ```json=
-{
-    name: "[삭제하려는 레이블 명]"
-}
+{}
 ```
 
 **Response**
@@ -669,7 +751,8 @@
                 "close" : integer,
             }
             "createdAt": "[마일스톤 처음 작성된 날짜]",
-            "updatedAt": "[마일스톤 수정 날짜]", 
+            "updatedAt": "[마일스톤 수정 날짜]",
+            "closedAt": "[마일스톤 닫힌 날짜]"
         },
         {
             "mid": "[등록된 마일스톤 아이디]",
@@ -683,6 +766,7 @@
             }
             "createdAt": "[마일스톤 처음 작성된 날짜]",
             "updatedAt": "[마일스톤 수정 날짜]", 
+            "closedAt": "[마일스톤 닫힌 날짜]"
         },
         ...
     ]
@@ -721,11 +805,22 @@
     "dueDate": null or "[마일스톤 마무리 날짜]",
     "content": null or "[마일스톤 내용]",
     "issues": {
-        "open" : integer,
-        "close" : integer,
+        [
+            {
+                "iid": int,
+                "title": string,
+                "isOpen": boolean
+            },
+            {
+                "iid": int,
+                "title": string,
+                "isOpen": boolean
+            }
+        ]
     }
     "createdAt": "[마일스톤 처음 작성된 날짜]",
     "updatedAt": "[마일스톤 수정 날짜]", 
+    "closedAt": "[마일스톤 닫힌 날짜]"
         
 }
 // status 400
@@ -779,6 +874,7 @@
 
 **Request**
 ```json=
+// 제목은 필수, dueDate, content는 선택
 {
     "title": "제목",
     "dueDate": null or "마감일",
@@ -868,7 +964,7 @@
 #### 5-2. 댓글 수정
 | Method   | URI      | Description |
 | -------- | -------- | ----------- |
-| PATCH    | api/comment/:id | 특정 댓글을 수정한다. |
+| PATCH    | api/comment/:cid | 특정 댓글을 수정한다. |
 
 **Request**
 ```json=
@@ -880,9 +976,7 @@
 **Response**
 ```json=
 // status 200
-{
-    
-}
+{}
 // status 400
 {
     "message": "오류 내용"
@@ -899,20 +993,61 @@
 #### 5-3. 댓글 삭제
 | Method   | URI      | Description |
 | -------- | -------- | ----------- |
-| DELETE   | api/comment/:id | 특정 댓글을 삭제한다. |
+| DELETE   | api/comment/:cid | 특정 댓글을 삭제한다. |
 
 **Request**
 ```json=
+{}
+```
+
+**Response**
+```json=
+// status 200
+{}
+// status 400
 {
-    
+    "message": "오류 내용"
 }
+```
+
+| Code | Description |
+| ---- | ----------- |
+| 200  | 댓글 삭제 성공 |
+| 400  | 댓글 삭제 실패 |
+
+<br>
+
+#### 5-4. 댓글 얻어오기
+| Method   | URI      | Description |
+| -------- | -------- | ----------- |
+| GET | api/comment/:iid | 특정 이슈에 대한 댓글을 모두 불러온다. |
+
+**Request**
+```json=
+{}
 ```
 
 **Response**
 ```json=
 // status 200
 {
-    
+    {
+        "cid": "댓글 아이디",
+        "content": "댓글 내용",
+        "createdAt": "댓글 처음 생성 일자",
+        "updatedAt": "댓글 최종 수정 일자",
+        "uid": "댓글 작성한 사람의 아이디 고유 번호",
+        "iid": "현재 작성한 글의 아이디"
+      },
+      ...
+      {
+        "cid": "댓글 아이디",
+        "content": "댓글 내용",
+        "createdAt": "댓글 처음 생성 일자",
+        "updatedAt": "댓글 최종 수정 일자",
+        "uid": "댓글 작성한 사람의 아이디 고유 번호",
+        "iid": "현재 작성한 글의 아이디"
+      },
 }
 // status 400
 {
@@ -925,8 +1060,78 @@
 | 200  | 댓글 삭제 성공 |
 | 400  | 댓글 삭제 실패 |
 
+<br>
+
 ### 이미지 저장 방식
 1. 서버 내 폴더 안에 저장 후 URL을 넘겨줌
-2. imgur API를 찾아서 해당 기능을 사용
+2. imageur API를 찾아서 해당 기능을 사용
 
 - 그 후 저장된 이미지의 URL을 반환
+
+### 6. User
+
+#### 6-1. 유저 목록 받아오기
+| Method   | URI      | Description |
+| -------- | -------- | ----------- |
+| GET      | api/user | 유저 정보를 받아온다. |
+
+**Request**
+```json=
+{}
+```
+
+**Response**
+```json=
+// status 200
+{
+    {
+        "uid": 13,
+        "userId": "testId",
+        "nickname": "Jungrae Cho",
+        "image": '이미지 URL'
+    },
+    {
+        "uid": 14,
+        "userId": "testId",
+        "nickname": "Jungrae Cho",
+        "image": '이미지 URL'
+    },
+    ...
+}
+// status 400
+{
+    "message": "오류 내용"
+}
+```
+
+| Code | Description |
+| ---- | ----------- |
+| 200  | 유저 목록 반환 |
+| 400  | 오류 내용 반환 |
+
+<br>
+
+#### 6-2. 유저 이미지 
+| Method   | URI      | Description |
+| -------- | -------- | ----------- |
+| POST      | api/image/profile | 유저의 이미지를 저장한다. |
+
+**Request**
+```json=
+input type="file" name="img"
+```
+
+**Response**
+```json=
+// status 200
+{
+    "link": "image URL"
+}
+// status 400
+{}
+```
+
+| Code | Description |
+| ---- | ----------- |
+| 200  | 이미지 주소 반환 |
+| 400  | 이미지 업로드 실패 |
