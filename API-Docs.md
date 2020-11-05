@@ -51,10 +51,11 @@
 | PATCH    | api/comment/:id | 특정 댓글을 수정한다. |
 | DELETE   | api/comment/:id | 특정 댓글을 삭제한다. |
 
-#### [User]()
+#### [User](https://github.com/boostcamp-2020/IssueTracker-05/wiki/API-Docs#6-user)
 | Method   | URI      | Description |
 | -------- | -------- | ----------- |
 | GET      | api/user | 유저 정보를 받아온다. |
+| POST     | api/image/profile | 유저의 이미지를 저장한다. |
 
 <br>
 
