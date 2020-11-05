@@ -4,7 +4,7 @@
 
 #### [📝 요구사항 명세서 📝](https://docs.google.com/spreadsheets/d/1b-VofzGHSOVnBWABg0ouAjqW2dhDYXcouFnjbKV5CNI/edit#gid=0)
 
-#### [ :books: API Docs(미완) :books: ](https://github.com/boostcamp-2020/IssueTracker-05/wiki/API-Docs)
+#### [ :books: API Docs :books: ](https://github.com/boostcamp-2020/IssueTracker-05/wiki/API-Docs)
 
 ___
 
