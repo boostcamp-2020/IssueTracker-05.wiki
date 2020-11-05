@@ -939,8 +939,7 @@ input type="file" name="img"
 **Request**
 ```json=
 {
-    "iid": "[댓글을 달 issue ID]",
-    "nickname": "[댓글을 작성한 유저 닉네임]",
+    "iid": "[댓글을 작성할 issue 식별 번호]",
     "comment": "[입력한 댓글 내용]"
 }
 ```
