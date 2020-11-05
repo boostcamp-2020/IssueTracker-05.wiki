@@ -898,7 +898,7 @@ input type="file" name="img"
 | 200  | 마일스톤 수정 성공 |
 | 400  | 마일스톤 수정 실패 |
 
-<hr>
+<br>
 
 #### 4-5. 원하는 마일스톤 삭제하기
 | Method   | URI      | Description |
