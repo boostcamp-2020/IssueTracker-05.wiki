@@ -50,6 +50,7 @@
 | POST     | api/comment | 새로운 댓글을 생성한다. |
 | PATCH    | api/comment/:id | 특정 댓글을 수정한다. |
 | DELETE   | api/comment/:id | 특정 댓글을 삭제한다. |
+| GET      | api/comment/:iid | 특정 이슈에 대한 댓글을 모두 불러온다. |
 
 #### [User](https://github.com/boostcamp-2020/IssueTracker-05/wiki/API-Docs#6-user)
 | Method   | URI      | Description |
