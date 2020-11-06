@@ -127,7 +127,7 @@
 
 - 위클리 팀 회고 
     - [1주차](https://github.com/boostcamp-2020/IssueTracker-05/wiki/Week01-%ED%8C%80-%ED%9A%8C%EA%B3%A0)
-    - [2주차]()
+    - [2주차](https://github.com/boostcamp-2020/IssueTracker-05/wiki/Week02-%ED%8C%80-%ED%9A%8C%EA%B3%A0)
     - [3주차]()
 
 - 스프린트 계획 회의록
