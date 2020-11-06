@@ -116,6 +116,7 @@ ___
 #### 📚 위클리 팀 회고 📚
 
 - [Week 1](https://github.com/boostcamp-2020/IssueTracker-05/wiki/Week01-%ED%8C%80-%ED%9A%8C%EA%B3%A0)
+- [Week 2](https://github.com/boostcamp-2020/IssueTracker-05/wiki/Week02-%ED%8C%80-%ED%9A%8C%EA%B3%A0)
 
 ---
 
