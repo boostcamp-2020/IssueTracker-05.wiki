@@ -58,3 +58,5 @@ class LoginManager {
         LoginManager.shared.requestCode()
     }
 ~~~
+
+이후 사용자가 로그인 버튼을 누르게 되면 브라우저를 통해 Github 인증을 거치게 되고 
