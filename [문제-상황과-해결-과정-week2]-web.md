@@ -21,7 +21,7 @@ web 팀원: J005_강석민, J131_윤현우, J214_한상욱
 - 해결
     - `src/models/user.js`와 `src/models/issue.js`에서 두 테이블을 associate하는 과정이 존재한다. `throught`만 설정해줬었는데, alias를 의미하는 `as`도 설정해줬어야 했다. 그렇게 설정한 alias는 service코드에서도 활용해야 한다. 정확한 이유는 모르겠지만, service에 있는 코드에서 user 테이블을 두 번 include할 때 어떤 것이 관계 테이블인 것이냐를 판단하는 기준인 것 같다. 
 
-    - `src/models/user.js`와 `src/services/issue.js`만 보면, 다음과 같이 `as`를 활용해야 한다.
+    - 다음과 같이 `as`를 활용해야 한다.
     ```javascript
     // src/models/user.js
     user.associate = (models) => {
