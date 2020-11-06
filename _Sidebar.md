@@ -111,6 +111,7 @@ ___
 #### 🧑🏻‍🤝‍🧑🏻 피어세션 🧑🏻‍🤝‍🧑🏻 
 
 - [Week 1](https://github.com/boostcamp-2020/IssueTracker-05/wiki/Week01-%ED%94%BC%EC%96%B4%EC%84%B8%EC%85%98)
+- [Week 2](https://github.com/boostcamp-2020/IssueTracker-05/wiki/Week02-%ED%94%BC%EC%96%B4%EC%84%B8%EC%85%98)
 
 #### 📚 위클리 팀 회고 📚
 
