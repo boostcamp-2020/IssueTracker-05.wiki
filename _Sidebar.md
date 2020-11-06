@@ -28,7 +28,7 @@ ___
 - [Day 07](https://github.com/boostcamp-2020/IssueTracker-05/wiki/Day07-%EC%8A%A4%ED%81%AC%EB%9F%BC)
 - [Day 08](https://github.com/boostcamp-2020/IssueTracker-05/wiki/Day08-%EC%8A%A4%ED%81%AC%EB%9F%BC)
 - [Day 09](https://github.com/boostcamp-2020/IssueTracker-05/wiki/Day09-%EC%8A%A4%ED%81%AC%EB%9F%BC)
-- [Day 10]()
+- [Day 10](https://github.com/boostcamp-2020/IssueTracker-05/wiki/Day10-%EC%8A%A4%ED%81%AC%EB%9F%BC)
 
 </p>
 </details>
