@@ -32,7 +32,7 @@ Xcode 에서 다음과 같이 URL Scheme 을 설정해 두어서 앱을 통해 T
 
 ## Code 얻기
 
-다음과 같은 URL에 요청을 하자
+다음과 같은 URL에 요청을 한다.
 
 `GET https://github.com/login/oauth/authorize`
 
