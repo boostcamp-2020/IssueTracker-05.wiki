@@ -255,7 +255,7 @@
 
 | Method   | URI      | Description |
 | -------- | -------- | ----------- |
-| GET      | api/issue/?page= | 특정 페이지의 이슈 목록을 불러온다. page=`0 or undefined`일 경우, 전체 이슈 목록을 불러온다.|
+| GET      | api/issue | 특정 페이지의 이슈 목록을 불러온다.|
 
 **Request**
 ```json=
@@ -319,6 +319,85 @@
 | 400  | 등록된 이슈 목록 불러오기 실패 |
 
 <br>
+
+#### 2-1. 등록된 필터링 이슈 목록 불러오기
+
+| Method   | URI      | Description |
+| -------- | -------- | ----------- |
+| GET      | api/issue | 특정 페이지의 이슈 목록을 불러온다.|
+
+**Query**
+
+- isOpen= true | false | undefined // 열림 / 닫힘 / 선택안함
+- isYours= true | undefined // 내가 쓴 이슈
+- mid= 마일스톤아이디 | undefined
+- assignees[]= 어사이니 목록 | undefined // 어사이니 목록 (or)
+- labels[]= 라벨 목록 | undefined // 선택한 라벨 목록 (or)
+- isComment= true | undefined // 내가 댓글을 작성한 이슈
+
+**Request**
+```json=
+{}
+```
+
+**Response**
+```json=
+{
+    {
+        "iid": "[이슈 아이디]",
+        "isOpen": "[열려있는 이슈인지 여부]", 
+        "title": "[이슈 제목]",
+        "createdAt": "[이슈가 만들어진 일시]",
+        "closedAt": null or "[이슈가 닫힌 일시]",
+        "user": {
+            "uid": "[이슈를 작성한 유저 식별 번호]",
+            "userId": "[이슈를 작성한 유저 아이디]",
+            "nickname": "[이슈를 작성한 유저 닉네임]",
+            "image": "[이슈를 작성한 유저의 프로필사진 링크]"
+        },
+        "comments": [] or [
+            {
+                "cid": "[댓글 식별 번호]",
+            },
+            ...
+        ],
+        "assignees": [] or [
+            {
+                "uid": "[assignee로 지정된 유저 식별 번호]",
+                "userId": "[assignee로 지정된 유저 아이디]",
+                "nickname": "[assignee로 지정된 유저 닉네임]",
+                "image": "[assignee로 지정된 유저의 프로필사진 링크]"
+            },
+            ...
+        ],
+        "labels": [] or [
+            {
+                "name": "[레이블 이름]",
+                "color": "[레이블 색상]"
+            },
+            ...
+        ],
+        "milestone": null or {
+            "mid": "[마일스톤 식별 번호]",
+            "title": "[마일스톤 제목]",
+            "issues": [
+                {
+                    "isOpen": "[할당되어 있는 이슈가 닫혀있는지 여부]"
+                },
+                ...
+            ]
+        }
+    } 
+}
+```
+
+| Code | Description |
+| ---- | ----------- |
+| 200  | 등록된 이슈 목록 불러오기 성공 |
+| 400  | 등록된 이슈 목록 불러오기 실패 |
+
+<br>
+
 
 #### 2-2. 원하는 이슈 하나 불러오기
 
@@ -1038,7 +1117,18 @@ input type="file" name="img"
         "createdAt": "댓글 처음 생성 일자",
         "updatedAt": "댓글 최종 수정 일자",
         "uid": "댓글 작성한 사람의 아이디 고유 번호",
-        "iid": "현재 작성한 글의 아이디"
+        "iid": "현재 작성한 글의 아이디",
+        "user": {
+            "uid": "댓글 작성한 사람의 아이디 고유 번호",
+            "userId": "유저 아이디",
+            "password": "유저 패스워드 해쉬",
+            "nickname": "유저 닉네임",
+            "OAuth": "Oauth 여부",
+            "resourceServer": "local",
+            "image": null,
+            "createdAt": "2020-11-05T13:52:01.000Z",
+            "updatedAt": "2020-11-05T13:52:01.000Z"
+            }
       },
       ...
       {
@@ -1047,7 +1137,18 @@ input type="file" name="img"
         "createdAt": "댓글 처음 생성 일자",
         "updatedAt": "댓글 최종 수정 일자",
         "uid": "댓글 작성한 사람의 아이디 고유 번호",
-        "iid": "현재 작성한 글의 아이디"
+        "iid": "현재 작성한 글의 아이디",
+        "user": {
+            "uid": "댓글 작성한 사람의 아이디 고유 번호",
+            "userId": "유저 아이디",
+            "password": "유저 패스워드 해쉬",
+            "nickname": "유저 닉네임",
+            "OAuth": "Oauth 여부",
+            "resourceServer": "local",
+            "image": null,
+            "createdAt": "2020-11-05T13:52:01.000Z",
+            "updatedAt": "2020-11-05T13:52:01.000Z"
+            }
       },
 }
 // status 400
@@ -1075,6 +1176,7 @@ input type="file" name="img"
 | Method   | URI      | Description |
 | -------- | -------- | ----------- |
 | GET      | api/user | 유저 정보를 받아온다. |
+
 
 **Request**
 ```json=
