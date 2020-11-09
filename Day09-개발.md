@@ -15,5 +15,16 @@
 - 실제 API의 request/response와 API 명세서에 기재되어 있는 API request/response를 비교하며 수정할 부분들을 수정
 
 ### iOS
+- Apple 로그인 구현 완료 (서버 API와 연동 확인 필요)
 
-- TBA
+- 각종버그 수정
+   - 탭바 버튼에 이미지 추가
+   - 폰트 사이즈 변경
+   - 토큰 값 수정
+   - 서버에 맞게 모델 설정
+   - 네비게이션 Title 안보이던 것 수정
+   - issueList close 요청 API service 함수 수정
+   - delete시 바로 셀 삭제 구현
+   - delete, close 후 셀이 다시 돌아오도록 수정
+
+- iOS 앱 배포
