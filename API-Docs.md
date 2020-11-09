@@ -748,7 +748,7 @@ input type="file" name="img"
 #### 3-4. 원하는 레이블 수정하기
 | Method   | URI      | Description |
 | -------- | -------- | ----------- |
-| PATCH    | api/label/:name | 특정 레이블을 수정한다.(수정한 항목만 보낸다.) |
+| PATCH    | api/label/:name | 특정 레이블을 수정한다.(params는 수정전 이름, request는 수정한 항목만 보낸다.) |
 
 **Request**
 ```json=
