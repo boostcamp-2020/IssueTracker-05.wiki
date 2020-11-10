@@ -1110,47 +1110,20 @@ input type="file" name="img"
 **Response**
 ```json=
 // status 200
-{
+[
     {
         "cid": "댓글 아이디",
         "content": "댓글 내용",
         "createdAt": "댓글 처음 생성 일자",
-        "updatedAt": "댓글 최종 수정 일자",
-        "uid": "댓글 작성한 사람의 아이디 고유 번호",
-        "iid": "현재 작성한 글의 아이디",
         "user": {
-            "uid": "댓글 작성한 사람의 아이디 고유 번호",
-            "userId": "유저 아이디",
-            "password": "유저 패스워드 해쉬",
-            "nickname": "유저 닉네임",
-            "OAuth": "Oauth 여부",
-            "resourceServer": "local",
-            "image": null,
-            "createdAt": "2020-11-05T13:52:01.000Z",
-            "updatedAt": "2020-11-05T13:52:01.000Z"
+            "uid": "댓글을 작성한 유저의 아이디 고유 번호",
+            "userId": "댓글을 작성한 유저의 아이디",
+            "nickname": "댓글을 작성한 유저의 닉네임",
+            "image": null or "댓글을 작성한 유저의 이미지 URL 링크",
             }
       },
       ...
-      {
-        "cid": "댓글 아이디",
-        "content": "댓글 내용",
-        "createdAt": "댓글 처음 생성 일자",
-        "updatedAt": "댓글 최종 수정 일자",
-        "uid": "댓글 작성한 사람의 아이디 고유 번호",
-        "iid": "현재 작성한 글의 아이디",
-        "user": {
-            "uid": "댓글 작성한 사람의 아이디 고유 번호",
-            "userId": "유저 아이디",
-            "password": "유저 패스워드 해쉬",
-            "nickname": "유저 닉네임",
-            "OAuth": "Oauth 여부",
-            "resourceServer": "local",
-            "image": null,
-            "createdAt": "2020-11-05T13:52:01.000Z",
-            "updatedAt": "2020-11-05T13:52:01.000Z"
-            }
-      },
-}
+]
 // status 400
 {
     "message": "오류 내용"
