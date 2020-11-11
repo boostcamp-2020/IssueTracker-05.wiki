@@ -960,7 +960,8 @@ input type="file" name="img"
 {
     "title": "제목",
     "dueDate": null or "마감일",
-    "content": null or "내용"
+    "content": null or "내용",
+    "isOpen": true, false,
 }
 ```
 
