@@ -115,7 +115,7 @@
 |-|-|-|-|-|-|
 |1주차||[Day 02](https://github.com/boostcamp-2020/IssueTracker-05/wiki/Day02-%EC%8A%A4%ED%81%AC%EB%9F%BC)|[Day 03](https://github.com/boostcamp-2020/IssueTracker-05/wiki/Day03-%EC%8A%A4%ED%81%AC%EB%9F%BC)|[Day 04](https://github.com/boostcamp-2020/IssueTracker-05/wiki/Day04-%EC%8A%A4%ED%81%AC%EB%9F%BC)|[Day 05](https://github.com/boostcamp-2020/IssueTracker-05/wiki/Day05-%EC%8A%A4%ED%81%AC%EB%9F%BC)|
 |2주차|[Day 06](https://github.com/boostcamp-2020/IssueTracker-05/wiki/Day06-%EC%8A%A4%ED%81%AC%EB%9F%BC)|[Day 07](https://github.com/boostcamp-2020/IssueTracker-05/wiki/Day07-%EC%8A%A4%ED%81%AC%EB%9F%BC)|[Day 08](https://github.com/boostcamp-2020/IssueTracker-05/wiki/Day08-%EC%8A%A4%ED%81%AC%EB%9F%BC)|[Day 09](https://github.com/boostcamp-2020/IssueTracker-05/wiki/Day09-%EC%8A%A4%ED%81%AC%EB%9F%BC)|[Day 10](https://github.com/boostcamp-2020/IssueTracker-05/wiki/Day10-%EC%8A%A4%ED%81%AC%EB%9F%BC)|
-|3주차|[Day 11](https://github.com/boostcamp-2020/IssueTracker-05/wiki/Day11-%EC%8A%A4%ED%81%AC%EB%9F%BC)|[Day 12](https://github.com/boostcamp-2020/IssueTracker-05/wiki/Day12-%EC%8A%A4%ED%81%AC%EB%9F%BC)|[Day 13](https://github.com/boostcamp-2020/IssueTracker-05/wiki/Day13-%ED%9A%8C%EA%B3%A0)|Day 14|Day 15|
+|3주차|[Day 11](https://github.com/boostcamp-2020/IssueTracker-05/wiki/Day11-%EC%8A%A4%ED%81%AC%EB%9F%BC)|[Day 12](https://github.com/boostcamp-2020/IssueTracker-05/wiki/Day12-%EC%8A%A4%ED%81%AC%EB%9F%BC)|[Day 13](https://github.com/boostcamp-2020/IssueTracker-05/wiki/Day13-%EC%8A%A4%ED%81%AC%EB%9F%BC)|Day 14|Day 15|
 
 - 데일리 회고
 
@@ -123,7 +123,7 @@
 |-|-|-|-|-|
 |1주차|[Day 01](https://github.com/boostcamp-2020/IssueTracker-05/wiki/Day01-%ED%9A%8C%EA%B3%A0)|[Day 02](https://github.com/boostcamp-2020/IssueTracker-05/wiki/Day02-%ED%9A%8C%EA%B3%A0)|[Day 03](https://github.com/boostcamp-2020/IssueTracker-05/wiki/Day03-%ED%9A%8C%EA%B3%A0)|[Day 04](https://github.com/boostcamp-2020/IssueTracker-05/wiki/Day04-%ED%9A%8C%EA%B3%A0)|
 |2주차|[Day 06](https://github.com/boostcamp-2020/IssueTracker-05/wiki/Day06-%ED%9A%8C%EA%B3%A0)|[Day 07](https://github.com/boostcamp-2020/IssueTracker-05/wiki/Day07-%EA%B0%9C%EB%B0%9C)|[Day 08](https://github.com/boostcamp-2020/IssueTracker-05/wiki/Day08-%ED%9A%8C%EA%B3%A0)|[Day 09](https://github.com/boostcamp-2020/IssueTracker-05/wiki/Day09-%ED%9A%8C%EA%B3%A0)|
-|3주차|[Day 11](https://github.com/boostcamp-2020/IssueTracker-05/wiki/Day11-%ED%9A%8C%EA%B3%A0)|Day 12|Day 13|Day 14|
+|3주차|[Day 11](https://github.com/boostcamp-2020/IssueTracker-05/wiki/Day11-%ED%9A%8C%EA%B3%A0)|[Day 12](https://github.com/boostcamp-2020/IssueTracker-05/wiki/Day12-%ED%9A%8C%EA%B3%A0)|[Day 13](https://github.com/boostcamp-2020/IssueTracker-05/wiki/Day13-%ED%9A%8C%EA%B3%A0)|Day 14|
 
 - 위클리 팀 회고 
     - [1주차](https://github.com/boostcamp-2020/IssueTracker-05/wiki/Week01-%ED%8C%80-%ED%9A%8C%EA%B3%A0)
