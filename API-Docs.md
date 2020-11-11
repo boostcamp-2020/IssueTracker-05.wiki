@@ -957,6 +957,7 @@ input type="file" name="img"
 **Request**
 ```json=
 // 제목은 필수, dueDate, content는 선택
+// isOpen일경우 isOpen 하나만 주어도 된다.
 {
     "title": "제목",
     "dueDate": null or "마감일",
