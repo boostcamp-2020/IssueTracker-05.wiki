@@ -7,7 +7,7 @@
 
 | Method   | URI      | Description |
 | -------- | -------- | ----------- |
-| POST |api/login/local | 회원가입으로 가입된 로컬 회원의 로그인 |
+| POST |api/login | 회원가입으로 가입된 로컬 회원의 로그인 |
 | GET |api/login/github | github OAuth를 활용한 회원의 로그인 |
 | GET |api/login/apple | apple OAuth를 활용한 회원의 로그인 |
 | POST | api/signup | 새로운 로컬 회원의 정보를 생성 |
@@ -66,7 +66,7 @@
 
 | Method | URI             | description                             |
 | ------ | -----------     | --------------------------------------- |
-|  POST  | api/login/local |회원가입으로 가입된 로컬 회원의 로그인        |
+|  POST  | api/login |회원가입으로 가입된 로컬 회원의 로그인        |
 
 **Request**
 ```json=
