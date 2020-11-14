@@ -137,8 +137,5 @@ weakSelf.status.searchResultTitleList.value
 |-|-|
 
 
-## git rebase -i 사용하기
-
-
 
 
