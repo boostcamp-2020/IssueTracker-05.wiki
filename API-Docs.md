@@ -89,12 +89,9 @@
   "user": {
     "uid": 1,
     "userId": "test",
-    "password": "$2b$12$PB.gWmhdULOJu/A7ldfBpO0eQGF0r95ptbjTwlWTZpse4qfB/ZQcm",
     "nickname": "test_nickname",
     "OAuth": false,
-    "resourceServer": "local",
-    "createdAt": "2020-10-29T05:49:17.000Z",
-    "updatedAt": "2020-10-29T05:49:17.000Z"
+    "resourceServer": "local"
   },
   "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1aWQiOjIsInVzZXJJZCI6InRlc3RzZHNkczEyMTIiLCJwYXNzd29yZCI6IiQyYiQxMiRQQi5nV21oZFVMT0p1L0E3bGRmQnBPMGVRR0Ywcjk1cHRialR3bFdUWnBzZTRxZkIvWlFjbSIsIm5pY2tuYW1lIjoidGVzdF9uaWNrbmFtZSIsIk9BdXRoIjpmYWxzZSwicmVzb3VyY2VTZXJ2ZXIiOiJsb2NhbCIsImNyZWF0ZWRBdCI6IjIwMjAtMTAtMjlUMDU6NDk6MTcuMDAwWiIsInVwZGF0ZWRBdCI6IjIwMjAtMTAtMjlUMDU6NDk6MTcuMDAwWiIsImlhdCI6MTYwNDAyMTY5MH0.vTY-UuBtctMceP8xfnBbqZsDlg3kz-8rTyMkwCpIl4o"
 }
